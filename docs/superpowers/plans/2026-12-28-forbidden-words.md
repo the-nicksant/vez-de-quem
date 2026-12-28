@@ -1765,7 +1765,7 @@ This needs the user and an HTTPS address; wake lock and offline use do not work 
 
 ## Status and next round
 
-Tasks 1-7 were implemented on 2026-12-28 without the commit steps. During the build, two browser tests were added (a full match, and every card fitting a 320 x 568 screen) along with a compact card style for short phones. The source files are now authoritative where they differ from the code above. The user's review of the deck (Task 7, Step 6) and Task 8 are still open.
+Tasks 1-7 were implemented on 2026-12-28 without the commit steps. During the build, two browser tests were added (a full match, and every card fitting a 320 x 568 screen) along with a compact card style for short phones. The library was later renamed from Jogos da Galera to Vez de Quem?. The source files are now authoritative where they differ from the code above. The user's review of the deck (Task 7, Step 6) and Task 8 are still open.
 
 ### Task 9: Visual redesign (done 2026-12-28, lambe-lambe direction)
 

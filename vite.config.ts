@@ -10,8 +10,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       workbox: { globPatterns: ['**/*.{js,css,html,svg,png,woff2}'] },
       manifest: {
-        name: 'Jogos da Galera',
-        short_name: 'Jogos',
+        name: 'Vez de Quem?',
+        short_name: 'Vez de Quem?',
         description: 'Jogos para a galera com um celular só.',
         lang: 'pt-BR',
         display: 'standalone',

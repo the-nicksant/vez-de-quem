@@ -15,7 +15,7 @@ export function App() {
   return (
     <main className="screen">
       <h1>
-        <FitText lines={['Jogos', 'da galera']} />
+        <FitText lines={['Vez de', 'quem?']} />
       </h1>
       <ul className="library">
         {games.map((g) => (

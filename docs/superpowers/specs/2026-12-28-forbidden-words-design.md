@@ -11,7 +11,7 @@ Success means a group can open a link, set up a match in under a minute, and fin
 ## Names
 
 - `party-games` is only the folder name. Party Games is also the publisher of the card game Não Pode, so it must not be the public name.
-- Working display names: **Jogos da Galera** (library) and **Palavra Vetada** (game). Each is easy to change later.
+- Display names: **Vez de Quem?** (library, chosen by the user on 2026-12-28) and **Palavra Vetada** (game). Each is easy to change later.
 - Cards, name and artwork are original. Nothing is copied from a commercial deck.
 
 ## Game rules
