@@ -4,17 +4,27 @@ Party games in Brazilian Portuguese for friends in the same room, played on one 
 
 **[Play it](https://vez-de-quem.nickthedev.workers.dev)**
 
-![The home screen, a card being played, and the screen for passing the phone to the other team](docs/screenshot.png)
+![The home screen, a Palavra Vetada card, and the bidding and clue screens of Quem dá menos?](docs/screenshot.png)
 
 ## Palavra Vetada
 
-The first game. Get your team to guess the word without saying any of the five forbidden ones, while someone from the other team watches the card beside you.
+Get your team to guess the word without saying any of the five forbidden ones, while someone from the other team watches the card beside you.
 
 - **Acertou:** your team scores a point.
 - **Pular:** the first skip in a turn is free. Each one after that gives the other team a point.
 - **Não pode!:** you said a forbidden word, so the other team scores a point.
 
 At the end of a turn, the group can correct any result before it counts. The game has 300 original cards in six categories.
+
+## Quem dá menos?
+
+A clue auction. Each card hides a person, place, thing or work (a film, book, song or show), described by eight clues from hardest to easiest. Everyone sees the first clue.
+
+1. **Bid:** teams take turns saying how many clues they need, each time fewer than the last bid.
+2. **Prova!:** if you doubt the other team, make them prove it. They open only the clues they bid, and have 60 seconds to give one answer.
+3. **Steal:** the team that doubted can then give a different answer.
+
+A correct answer is worth 8 points with one clue, down to 1 point with all eight, whether proved or stolen. If nobody gets it, the team that doubted scores 1. The game has 60 original cards in four categories, with sources for their facts.
 
 ## Run it locally
 
@@ -34,13 +44,30 @@ npm run dev
 
 ## Add or change cards
 
-Cards are plain text files in [`src/games/forbidden-words/decks`](src/games/forbidden-words/decks), one per line, with exactly five forbidden words:
+Cards are plain text files, and `npm test` reports badly written or repeated ones.
+
+**Palavra Vetada** cards are in [`src/games/forbidden-words/decks`](src/games/forbidden-words/decks), one per line, with exactly five forbidden words:
 
 ```text
 Brigadeiro | chocolate, festa, leite condensado, granulado, doce
 ```
 
-`npm test` reports badly written or repeated cards.
+**Quem dá menos?** cards are in [`src/games/clue-auction/decks`](src/games/clue-auction/decks), separated by a blank line. Each has the answer, eight clues from hardest to easiest, and at least one source:
+
+```text
+Bicicleta
+Um barão alemão é considerado meu inventor.
+Os irmãos Wright me vendiam antes de fazer aviões.
+Somos mais de 1 bilhão no mundo.
+Sou um dos jeitos mais eficientes de usar a força humana.
+Uso corrente, mas não estou presa.
+Muita gente cai enquanto aprende a me usar.
+Tenho selim e guidão.
+Tenho duas rodas e dois pedais.
+fonte: https://pt.wikipedia.org/wiki/Bicicleta
+```
+
+A clue can have up to 70 characters and can't contain the answer. If you add or remove cards, update the expected count in [`cards.test.ts`](src/games/clue-auction/cards.test.ts).
 
 ## Add a game
 
