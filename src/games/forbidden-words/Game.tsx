@@ -3,7 +3,7 @@ import { Over, Paused } from '../../shared/match-ui'
 import { playTimeUp, unlockSound } from '../../shared/sound'
 import { useTurnClock } from '../../shared/useTurnClock'
 import { useWakeLock } from '../../shared/useWakeLock'
-import { cards } from './cards'
+import { cards } from '../../shared/words/cards'
 import {
   confirmTurn, createMatch, currentTeam, endTurn, pause, play, resume, setResult, startTurn, tick,
   winner,

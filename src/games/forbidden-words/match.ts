@@ -2,7 +2,7 @@ import { drawCard } from '../../shared/draw'
 import type { Random } from '../../shared/draw'
 import { equalTurnsWinner } from '../../shared/teams'
 import type { Pair, Team } from '../../shared/teams'
-import type { Card, CategoryId } from './cards'
+import type { Card, CategoryId } from '../../shared/words/cards'
 
 export type Result = 'correct' | 'skip' | 'foul' | 'none'
 export type Phase = 'ready' | 'playing' | 'paused' | 'review' | 'over'

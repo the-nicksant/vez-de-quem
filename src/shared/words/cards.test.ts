@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { normalize } from '../../shared/text'
+import { normalize } from '../text'
 import { cards, categories, parseDeck } from './cards'
 
 test('parses cards and ignores blank lines and comments', () => {

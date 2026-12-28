@@ -1,4 +1,4 @@
-import { normalize } from '../../shared/text'
+import { normalize } from '../text'
 import brasil from './decks/brasil.txt?raw'
 import comida from './decks/comida.txt?raw'
 import diaADia from './decks/dia-a-dia.txt?raw'

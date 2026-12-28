@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { FitText, splitLines } from '../../shared/FitText'
 import { Icon } from '../../shared/Icon'
-import { categories } from './cards'
-import type { Card } from './cards'
 import { Choice, QuitScreen, Score, TeamFields, teamNames } from '../../shared/match-ui'
 import { other } from '../../shared/teams'
 import type { Team } from '../../shared/teams'
+import { CategoryPicker } from '../../shared/words/CategoryPicker'
+import type { Card } from '../../shared/words/cards'
 import { currentTeam, turnPoints } from './match'
 import type { Match, Result, Settings } from './match'
 
@@ -63,32 +63,10 @@ export function Setup(props: { initial: Settings; onStart: (settings: Settings) 
           value={settings.target}
           onChange={(target) => setSettings({ ...settings, target })}
         />
-        <fieldset>
-          <legend>Categorias</legend>
-          <div className="categories">
-            {categories.map(({ id, name }) => (
-              <label key={id} className="option">
-                <input
-                  type="checkbox"
-                  checked={settings.categories.includes(id)}
-                  onChange={(e) =>
-                    setSettings({
-                      ...settings,
-                      categories: e.target.checked
-                        ? [...settings.categories, id]
-                        : settings.categories.filter((c) => c !== id),
-                    })
-                  }
-                />
-                <span>
-                  {name}
-                  <Icon name="check" />
-                </span>
-              </label>
-            ))}
-          </div>
-        </fieldset>
-        {settings.categories.length === 0 && <p role="alert">Escolha pelo menos uma categoria.</p>}
+        <CategoryPicker
+          selected={settings.categories}
+          onChange={(categories) => setSettings({ ...settings, categories })}
+        />
         <button className="block big" disabled={settings.categories.length === 0}>
           Começar partida
         </button>

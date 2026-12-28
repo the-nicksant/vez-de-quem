@@ -1,5 +1,5 @@
 import { load, save } from '../../shared/storage'
-import { cards, categories } from './cards'
+import { cards, categories } from '../../shared/words/cards'
 import { pause } from './match'
 import type { Match, Settings } from './match'
 

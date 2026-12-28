@@ -82,7 +82,7 @@ test('team names fit the score strip on a small phone', async ({ page }) => {
   expect(overflow).toBe(0)
 })
 
-const decks = 'src/games/forbidden-words/decks/'
+const decks = 'src/shared/words/decks/'
 for (const file of readdirSync(decks)) {
   test(`every card in ${file} fits a small phone`, async ({ page }) => {
     const category = file.replace('.txt', '')

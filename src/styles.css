@@ -306,6 +306,35 @@ input[type='text'] {
 .reveal .option + .option { margin-top: 8px; }
 .reveal .option b { text-align: right; }
 
+/* Odd one out */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.people { display: flex; flex-direction: column; }
+.people label { display: grid; grid-template-columns: 26px 1fr; align-items: center; margin-bottom: 8px; }
+.people label b { font: 400 34px/1 var(--poster); }
+.people .plain { align-self: flex-start; padding-left: 26px; }
+.hint { padding-left: 26px; font-size: 15px; }
+.secret h1 {
+  display: flex;
+  align-items: center;
+  font: 400 52px/1 var(--poster);
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+}
+.secret p:nth-of-type(2) { min-height: 2.7em; }
+.names { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.names .block { min-width: 0; padding-inline: 8px; font-size: 26px; overflow-wrap: anywhere; }
+.names .option span { min-width: 0; overflow-wrap: anywhere; padding: 4px 10px; font: 400 26px/1 var(--poster); letter-spacing: 0.02em; text-transform: uppercase; }
+.accuse .option :checked + span { background: var(--ink); }
+.accuse > .big, .judge > .big { font-size: min(36px, 9.6vw); }
+.judge .fit, .standings .fit { display: flex; flex-direction: column; justify-content: center; }
+.judge fieldset { transition: opacity 0.15s ease-out; }
+.judge .unused { opacity: 0.4; }
+.answer strong { display: block; padding-top: 6px; font: 400 44px/1 var(--poster); text-transform: uppercase; }
+.ranking { margin: 0 calc(-1 * var(--gutter)); padding: 6px var(--gutter); background: var(--ink); color: var(--paper); }
+.ranking div { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 5px 0; }
+.ranking dt, .ranking dd { font: 400 clamp(25px, 4.4dvh, 36px) / 1 var(--poster); text-transform: uppercase; letter-spacing: 0.02em; }
+.ranking dd { color: var(--yellow); font-variant-numeric: tabular-nums; }
+
 /* Review */
 .review { margin: 0 calc(-1 * var(--gutter)); background: var(--ink); color: var(--paper); }
 .review li {
@@ -343,6 +372,11 @@ input[type='text'] {
   .clues li { padding: 3px var(--gutter); line-height: 1.18; }
   .bids button { min-height: 56px; }
   .steal .block.big, .reveal .block.big { min-height: 60px; }
+  .accuse .block.big, .judge .block.big, .standings .block.big { min-height: 56px; }
+  .names .option span, .names .block { min-height: 48px; font-size: 22px; }
+  .screen.judge, .screen.standings { gap: 8px; }
+  .screen.judge > h1, .screen.standings > h1, .screen.accuse > h1 { min-height: 76px; }
+  .ranking div { padding: 3px 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

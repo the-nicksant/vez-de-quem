@@ -4,7 +4,7 @@ Party games in Brazilian Portuguese for friends in the same room, played on one 
 
 **[Play it](https://vez-de-quem.nickthedev.workers.dev)**
 
-![The home screen, a Palavra Vetada card, and the bidding and clue screens of Quem dá menos?](docs/screenshot.png)
+![The home screen, a Palavra Vetada card, a Quem dá menos? auction, and choosing a suspect in Quem tá por fora?](docs/screenshot.png)
 
 ## Palavra Vetada
 
@@ -26,6 +26,16 @@ A clue auction. Each card hides a person, place, thing or work (a film, book, so
 
 A correct answer is worth 8 points with one clue, down to 1 point with all eight, whether proved or stolen. If nobody gets it, the team that doubted scores 1. The game has 60 original cards in four categories, with sources for their facts.
 
+## Quem tá por fora?
+
+A bluffing game for 3 to 8 people, each playing for themselves. The phone goes around and everyone secretly sees the same word, except one person, who sees only its category.
+
+1. **Clues:** go around the circle twice. Each person says one word related to the secret, without giving it away.
+2. **Point:** count to three, and everyone points at a suspect together. If the most-pointed person is tied, point again among those tied. A second tie is an escape.
+3. **Last chance:** a person who is caught can still say what they think the word is.
+
+Escaping, or being caught and guessing the word, is worth 2 points. If the guess is wrong, everyone who pointed correctly scores 1. The game uses 295 of the Palavra Vetada words, leaving out five that have two common meanings.
+
 ## Run it locally
 
 You need Node 22.12 or newer.
@@ -46,11 +56,13 @@ npm run dev
 
 Cards are plain text files, and `npm test` reports badly written or repeated ones.
 
-**Palavra Vetada** cards are in [`src/games/forbidden-words/decks`](src/games/forbidden-words/decks), one per line, with exactly five forbidden words:
+**Palavra Vetada** cards are in [`src/shared/words/decks`](src/shared/words/decks), one per line, with exactly five forbidden words:
 
 ```text
 Brigadeiro | chocolate, festa, leite condensado, granulado, doce
 ```
+
+The words also appear in **Quem tá por fora?**. If a new word has two common meanings, add it to the exclusions in [`words.ts`](src/games/odd-one-out/words.ts). Adding or removing words also changes the total of 295 checked in [`round.test.ts`](src/games/odd-one-out/round.test.ts) and [`odd-one-out.spec.ts`](e2e/odd-one-out.spec.ts).
 
 **Quem dá menos?** cards are in [`src/games/clue-auction/decks`](src/games/clue-auction/decks), separated by a blank line. Each has the answer, eight clues from hardest to easiest, and at least one source:
 

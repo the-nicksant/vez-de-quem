@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import type { Card } from './cards'
+import type { Card } from '../../shared/words/cards'
 import {
   confirmTurn, createMatch, currentTeam, endTurn, pause, play, resume, setResult, startTurn,
   tick, turnPoints, winner,
