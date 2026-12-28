@@ -1,7 +1,9 @@
+import { drawCard } from '../../shared/draw'
+import type { Random } from '../../shared/draw'
+import { equalTurnsWinner } from '../../shared/teams'
+import type { Pair, Team } from '../../shared/teams'
 import type { Card, CategoryId } from './cards'
 
-export type Pair<T> = [T, T]
-export type Team = 0 | 1
 export type Result = 'correct' | 'skip' | 'foul' | 'none'
 export type Phase = 'ready' | 'playing' | 'paused' | 'review' | 'over'
 
@@ -33,8 +35,6 @@ export interface Match {
   remainingMs: number
 }
 
-type Random = () => number
-
 export function createMatch(settings: Settings, used: string[] = []): Match {
   return {
     settings,
@@ -57,23 +57,8 @@ function draw(match: Match, cards: Card[], random: Random): Match {
   const pool = cards
     .filter((card) => match.settings.categories.includes(card.category))
     .map((card) => card.id)
-  if (pool.length === 0) throw new Error('Nenhuma carta nas categorias escolhidas')
-
-  let used = match.used
-  let available = pool.filter((id) => !used.includes(id))
-  if (available.length === 0) {
-    // The selection ran out. Return its cards, except those seen this turn.
-    const seen = match.plays.map((play) => play.cardId)
-    used = used.filter((id) => !pool.includes(id) || seen.includes(id))
-    available = pool.filter((id) => !used.includes(id))
-  }
-  if (available.length === 0) {
-    // This one turn used the whole selection, so repeating is unavoidable.
-    used = used.filter((id) => !pool.includes(id))
-    available = pool
-  }
-  const cardId = available[Math.floor(random() * available.length)]!
-  return { ...match, cardId, used: [...used, cardId] }
+  const seen = match.plays.map((play) => play.cardId)
+  return { ...match, ...drawCard(pool, match.used, seen, random) }
 }
 
 export function startTurn(match: Match, cards: Card[], now: number, random: Random): Match {
@@ -143,10 +128,7 @@ export function turnPoints(plays: Play[]): { own: number; opponent: number } {
 }
 
 export function winner(match: Match): Team | null {
-  const [a, b] = match.scores
-  const equalTurns = match.turn > 0 && match.turn % 2 === 0
-  if (!equalTurns || a === b || Math.max(a, b) < match.settings.target) return null
-  return a > b ? 0 : 1
+  return equalTurnsWinner(match.scores, match.turn, match.settings.target)
 }
 
 export function confirmTurn(match: Match): Match {

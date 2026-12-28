@@ -1,3 +1,4 @@
+import { normalize } from '../../shared/text'
 import brasil from './decks/brasil.txt?raw'
 import comida from './decks/comida.txt?raw'
 import diaADia from './decks/dia-a-dia.txt?raw'
@@ -21,14 +22,6 @@ export interface Card {
   category: CategoryId
   word: string
   forbidden: string[]
-}
-
-export function normalize(text: string): string {
-  return text
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .trim()
 }
 
 /** One card per line: `Palavra | proibida 1, proibida 2, proibida 3, proibida 4, proibida 5` */

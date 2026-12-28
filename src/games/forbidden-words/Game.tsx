@@ -1,13 +1,16 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
+import { Over, Paused } from '../../shared/match-ui'
 import { playTimeUp, unlockSound } from '../../shared/sound'
+import { useTurnClock } from '../../shared/useTurnClock'
 import { useWakeLock } from '../../shared/useWakeLock'
 import { cards } from './cards'
 import {
   confirmTurn, createMatch, currentTeam, endTurn, pause, play, resume, setResult, startTurn, tick,
+  winner,
 } from './match'
 import type { Match, Settings } from './match'
 import { loadSaved, saveGame } from './saved'
-import { Over, Paused, Playing, Ready, Review, Setup } from './screens'
+import { Playing, Ready, Review, Setup } from './screens'
 
 const doubleTapMs = 400
 const cardById = new Map(cards.map((card) => [card.id, card]))
@@ -34,30 +37,18 @@ export function Game() {
   const phase = match?.phase
   useWakeLock(phase === 'playing')
 
-  useEffect(() => {
-    if (phase !== 'playing') return
-    const timer = setInterval(() => {
-      const time = Date.now()
+  useTurnClock(
+    phase === 'playing',
+    (time) => {
       setNow(time)
       const current = latest.current.match
       if (current) commit(tick(current, time))
-    }, 100)
-    const pauseNow = () => {
+    },
+    (time) => {
       const current = latest.current.match
-      if (current) commit(pause(current, Date.now()))
-    }
-    const onVisibility = () => {
-      if (document.hidden) pauseNow()
-    }
-    document.addEventListener('visibilitychange', onVisibility)
-    window.addEventListener('pagehide', pauseNow)
-    return () => {
-      clearInterval(timer)
-      document.removeEventListener('visibilitychange', onVisibility)
-      window.removeEventListener('pagehide', pauseNow)
-      pauseNow() // Leaving the game, for example with the Back button.
-    }
-  }, [phase])
+      if (current) commit(pause(current, time))
+    },
+  )
 
   if (!match) {
     return (
@@ -106,6 +97,8 @@ export function Game() {
       return (
         <Paused
           secondsLeft={toSeconds(match.remainingMs)}
+          hidden="A carta está escondida."
+          endLabel="Terminar turno"
           onResume={() => beginPlaying((time) => resume(match, time))}
           onEnd={() => commit(endTurn(match))}
         />
@@ -122,7 +115,9 @@ export function Game() {
     case 'over':
       return (
         <Over
-          match={match}
+          teams={match.settings.teams}
+          scores={match.scores}
+          winner={winner(match) ?? 0}
           onRematch={() => commit(createMatch(match.settings, match.used))}
           onSetup={() => commit(null)}
         />

@@ -3,8 +3,11 @@ import { FitText, splitLines } from '../../shared/FitText'
 import { Icon } from '../../shared/Icon'
 import { categories } from './cards'
 import type { Card } from './cards'
-import { currentTeam, turnPoints, winner } from './match'
-import type { Match, Result, Settings, Team } from './match'
+import { Choice, QuitScreen, Score, TeamFields, teamNames } from '../../shared/match-ui'
+import { other } from '../../shared/teams'
+import type { Team } from '../../shared/teams'
+import { currentTeam, turnPoints } from './match'
+import type { Match, Result, Settings } from './match'
 
 const resultNames: Record<Result, string> = {
   correct: 'Acertou',
@@ -13,43 +16,8 @@ const resultNames: Record<Result, string> = {
   none: 'Sem resposta',
 }
 
-function other(team: Team): Team {
-  return team === 0 ? 1 : 0
-}
-
-function Choice(props: {
-  label: string
-  options: number[]
-  suffix: string
-  value: number
-  onChange: (value: number) => void
-}) {
-  return (
-    <fieldset>
-      <legend>{props.label}</legend>
-      <div className="numbers">
-        {props.options.map((option) => (
-          <label key={option} className="option">
-            <input
-              type="radio"
-              name={props.label}
-              checked={option === props.value}
-              onChange={() => props.onChange(option)}
-            />
-            <span>
-              {option}
-              {props.suffix}
-            </span>
-          </label>
-        ))}
-      </div>
-    </fieldset>
-  )
-}
-
 export function Setup(props: { initial: Settings; onStart: (settings: Settings) => void }) {
   const [settings, setSettings] = useState(props.initial)
-  const { teams } = settings
 
   return (
     <main className="screen">
@@ -74,30 +42,13 @@ export function Setup(props: { initial: Settings; onStart: (settings: Settings) 
       <form
         onSubmit={(event) => {
           event.preventDefault()
-          props.onStart({
-            ...settings,
-            teams: [teams[0].trim() || 'Time A', teams[1].trim() || 'Time B'],
-          })
+          props.onStart({ ...settings, teams: teamNames(settings.teams) })
         }}
       >
-        <label>
-          Primeiro time
-          <input
-            type="text"
-            maxLength={20}
-            value={teams[0]}
-            onChange={(e) => setSettings({ ...settings, teams: [e.target.value, teams[1]] })}
-          />
-        </label>
-        <label>
-          Segundo time
-          <input
-            type="text"
-            maxLength={20}
-            value={teams[1]}
-            onChange={(e) => setSettings({ ...settings, teams: [teams[0], e.target.value] })}
-          />
-        </label>
+        <TeamFields
+          teams={settings.teams}
+          onChange={(teams) => setSettings({ ...settings, teams })}
+        />
         <Choice
           label="Tempo por turno"
           options={[30, 60, 90]}
@@ -146,44 +97,16 @@ export function Setup(props: { initial: Settings; onStart: (settings: Settings) 
   )
 }
 
-function Score({ match }: { match: Match }) {
-  return (
-    <dl className="score">
-      {([0, 1] as const).map((team) => (
-        <div key={team}>
-          <dt>{match.settings.teams[team]}</dt>
-          <dd>{match.scores[team]}</dd>
-        </div>
-      ))}
-    </dl>
-  )
-}
-
 export function Ready(props: { match: Match; onStart: () => void; onQuit: () => void }) {
   const [quitting, setQuitting] = useState(false)
   const team = currentTeam(props.match)
   const { teams, target } = props.match.settings
 
-  if (quitting) {
-    return (
-      <main className="screen full dark">
-        <h1>
-          <FitText fill lines={['Encerrar', 'a partida?']} />
-        </h1>
-        <p>O placar será perdido.</p>
-        <button className="block big" onClick={() => setQuitting(false)}>
-          Continuar jogando
-        </button>
-        <button className="block danger" onClick={props.onQuit}>
-          Encerrar partida
-        </button>
-      </main>
-    )
-  }
+  if (quitting) return <QuitScreen onStay={() => setQuitting(false)} onQuit={props.onQuit} />
 
   return (
     <main className={`screen full team-${team}`}>
-      <Score match={props.match} />
+      <Score teams={teams} scores={props.match.scores} />
       <h1>
         <FitText fill lines={['Passe o', 'celular para', ...splitLines(teams[team])]} />
       </h1>
@@ -254,23 +177,6 @@ export function Playing(props: {
   )
 }
 
-export function Paused(props: { secondsLeft: number; onResume: () => void; onEnd: () => void }) {
-  return (
-    <main className="screen full dark">
-      <h1>
-        <FitText fill lines={['Jogo', 'pausado']} />
-      </h1>
-      <p>Faltam {props.secondsLeft} segundos. A carta está escondida.</p>
-      <button className="block big" onClick={props.onResume}>
-        Continuar
-      </button>
-      <button className="plain" onClick={props.onEnd}>
-        Terminar turno
-      </button>
-    </main>
-  )
-}
-
 export function Review(props: {
   match: Match
   wordOf: (cardId: string) => string
@@ -315,37 +221,6 @@ export function Review(props: {
       <button className="block big" onClick={props.onConfirm}>
         Confirmar pontos
       </button>
-    </main>
-  )
-}
-
-export function Over(props: { match: Match; onRematch: () => void; onSetup: () => void }) {
-  const { match } = props
-  const team = winner(match) ?? 0
-  return (
-    <main className={`screen full over team-${team}`}>
-      <h1>
-        <FitText fill lines={['Deu', ...splitLines(`${match.settings.teams[team]}!`)]} />
-      </h1>
-      <dl className="final">
-        {[team, other(team)].map((t) => (
-          <div key={t}>
-            <dt>{match.settings.teams[t]}</dt>
-            <dd>{match.scores[t]}</dd>
-          </div>
-        ))}
-      </dl>
-      <button className="block big" onClick={props.onRematch}>
-        Jogar de novo
-      </button>
-      <div className="links">
-        <button className="plain" onClick={props.onSetup}>
-          Mudar ajustes
-        </button>
-        <a className="plain" href="#/">
-          Outros jogos
-        </a>
-      </div>
     </main>
   )
 }

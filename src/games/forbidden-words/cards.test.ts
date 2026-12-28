@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest'
-import { cards, categories, normalize, parseDeck } from './cards'
+import { normalize } from '../../shared/text'
+import { cards, categories, parseDeck } from './cards'
 
 test('parses cards and ignores blank lines and comments', () => {
   expect(parseDeck('lugares', '# nota\n\nPraia | mar, areia, sol, onda, verão\n')).toEqual([

@@ -8,13 +8,15 @@ beforeEach(() => {
 })
 afterEach(cleanup)
 
-test('lists the game and opens it from the URL hash', () => {
+test.each([
+  [/Palavra Vetada/, '#/palavra-vetada', 'Palavra vetada'],
+  [/Quem dá menos/, '#/quem-da-menos', 'Quem dá menos?'],
+])('lists %s and opens it from the URL hash', (name, hash, title) => {
   render(<App />)
-  const link = screen.getByRole('link', { name: /Palavra Vetada/ })
-  expect(link.getAttribute('href')).toBe('#/palavra-vetada')
+  expect(screen.getByRole('link', { name }).getAttribute('href')).toBe(hash)
   act(() => {
-    window.location.hash = '#/palavra-vetada'
+    window.location.hash = hash
     window.dispatchEvent(new HashChangeEvent('hashchange'))
   })
-  expect(screen.getByRole('button', { name: 'Começar partida' })).toBeTruthy()
+  expect(screen.getByRole('heading', { name: title })).toBeTruthy()
 })
