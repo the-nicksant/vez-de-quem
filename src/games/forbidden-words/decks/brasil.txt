@@ -1,0 +1,50 @@
+Carnaval | samba, fantasia, bloco, fevereiro, desfile
+Capivara | animal, roedor, rio, grande, Curitiba
+Festa junina | quadrilha, fogueira, milho, São João, caipira
+Quadrilha | junina, dança, par, ladrão, caipira
+Saci-Pererê | perna, gorro, cachimbo, folclore, redemoinho
+Curupira | pé, trás, floresta, folclore, cabelo
+Iara | sereia, rio, cantar, folclore, água
+Boto-cor-de-rosa | rio, chapéu, golfinho, engravidar, Amazônia
+Lobisomem | lua cheia, homem, uivar, pelo, sexta-feira
+Cristo Redentor | Rio, braços abertos, estátua, Corcovado, Jesus
+Pão de Açúcar | bondinho, Rio, morro, supermercado, vista
+Copacabana | praia, Rio, calçadão, princesinha, Réveillon
+Amazônia | floresta, verde, Manaus, rio, árvore
+Pantanal | jacaré, novela, Mato Grosso, Juma, onça
+Lençóis Maranhenses | areia, duna, lagoa, Nordeste, cama
+Cataratas do Iguaçu | água, Foz, Paraná, queda, Argentina
+Fernando de Noronha | ilha, praia, Pernambuco, mergulho, caro
+Brasília | capital, presidente, Niemeyer, Congresso, Distrito Federal
+Avenida Paulista | São Paulo, MASP, rua, domingo, prédio
+Pelourinho | Salvador, Bahia, ladeira, Olodum, colorido
+Capoeira | luta, roda, berimbau, ginga, dança
+Samba | Carnaval, Rio, pandeiro, dançar, escola
+Forró | sanfona, Nordeste, dançar, par, Gonzaga
+Sertanejo | dupla, música, viola, Goiás, sofrência
+Funk | baile, Rio, batida, Anitta, rebolar
+Bossa nova | Ipanema, Tom Jobim, violão, João Gilberto, música
+Axé | Bahia, Ivete, Carnaval, dançar, Salvador
+Frevo | Recife, sombrinha, Pernambuco, dança, Carnaval
+Berimbau | capoeira, corda, arco, cabaça, instrumento
+Pandeiro | samba, instrumento, bater, redondo, mão
+Trio elétrico | caminhão, Salvador, Carnaval, música, Ivete
+Pelé | futebol, rei, Santos, dez, gol
+Ayrton Senna | Fórmula 1, piloto, corrida, capacete, Galvão
+Marta | futebol, mulher, camisa dez, seleção, jogadora
+Santos Dumont | avião, inventor, 14-Bis, aeroporto, chapéu
+Tiradentes | enforcado, feriado, dentista, abril, Inconfidência
+Dom Pedro | imperador, Independência, Ipiranga, grito, Portugal
+Lampião | cangaço, Maria Bonita, sertão, chapéu, Nordeste
+Machado de Assis | Dom Casmurro, escritor, livro, Capitu, Brás Cubas
+Tarsila do Amaral | Abaporu, pintora, quadro, arte, modernismo
+Silvio Santos | SBT, dinheiro, auditório, domingo, avião
+Xuxa | baixinhos, loira, nave, Paquita, rainha
+Pix | dinheiro, transferir, chave, celular, banco
+SUS | saúde, hospital, grátis, vacina, público
+CPF | documento, número, nota, onze, identidade
+Jogo do bicho | animal, aposta, ilegal, número, bicheiro
+Rede | balançar, deitar, dormir, pescar, internet
+Havaianas | chinelo, borracha, pé, praia, marca
+Tucano | bico, ave, colorido, PSDB, voar
+Vira-lata caramelo | cachorro, rua, raça, meme, cor

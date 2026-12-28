@@ -1,0 +1,50 @@
+Praia | mar, areia, sol, onda, verão
+Aeroporto | avião, voar, viagem, mala, embarque
+Hospital | médico, doente, enfermeira, ambulância, cirurgia
+Farmácia | remédio, receita, comprar, drogaria, comprimido
+Supermercado | carrinho, compras, comida, caixa, corredor
+Feira | barraca, fruta, rua, pastel, verdura
+Shopping | loja, compras, praça de alimentação, escada rolante, vitrine
+Cinema | filme, pipoca, tela, ingresso, escuro
+Teatro | palco, ator, peça, plateia, cortina
+Museu | arte, quadro, antigo, exposição, história
+Biblioteca | livro, silêncio, ler, emprestar, estante
+Escola | aluno, professor, aula, estudar, recreio
+Universidade | faculdade, curso, vestibular, estudar, diploma
+Igreja | padre, missa, rezar, Deus, domingo
+Cemitério | morto, enterrar, túmulo, caixão, flores
+Delegacia | polícia, preso, crime, boletim, denúncia
+Prisão | cela, grade, preso, crime, cadeia
+Tribunal | juiz, advogado, julgamento, réu, martelo
+Banco | dinheiro, conta, gerente, agência, sentar
+Lotérica | Mega-Sena, aposta, jogo, conta, sorte
+Padaria | pão, café, manhã, francês, forno
+Restaurante | comer, garçom, cardápio, mesa, chef
+Boteco | cerveja, bar, mesa, petisco, amigos
+Balada | dançar, noite, música, DJ, festa
+Motel | casal, estrada, quarto, cama, sexo
+Hotel | quarto, hóspede, viagem, recepção, diária
+Acampamento | barraca, fogueira, mato, dormir, lanterna
+Fazenda | vaca, campo, animal, plantação, interior
+Floresta | árvore, mato, animal, Amazônia, verde
+Deserto | areia, camelo, quente, seco, Saara
+Ilha | água, mar, náufrago, cercada, deserta
+Cachoeira | água, queda, pedra, trilha, rio
+Vulcão | lava, erupção, montanha, quente, fogo
+Caverna | escura, morcego, pedra, Batman, pré-história
+Montanha | alta, subir, escalar, neve, pico
+Rodoviária | ônibus, viagem, passagem, mala, embarque
+Metrô | trem, trilho, estação, subterrâneo, vagão
+Posto de gasolina | carro, abastecer, combustível, frentista, tanque
+Estacionamento | carro, vaga, parar, shopping, garagem
+Oficina | carro, mecânico, consertar, graxa, quebrado
+Lavanderia | roupa, máquina, sabão, limpar, secar
+Salão de beleza | cabelo, unha, cortar, manicure, escova
+Estádio | futebol, torcida, jogo, Maracanã, arquibancada
+Piscina | nadar, água, cloro, mergulhar, azul
+Parque de diversões | montanha-russa, roda-gigante, brinquedo, criança, Disney
+Circo | palhaço, lona, picadeiro, mágico, malabarista
+Zoológico | animal, jaula, leão, girafa, visitar
+Aquário | peixe, água, vidro, signo, tubarão
+Castelo | rei, princesa, torre, medieval, Disney
+Lua | céu, noite, astronauta, cheia, satélite

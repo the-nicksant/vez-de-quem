@@ -1,0 +1,50 @@
+Brigadeiro | chocolate, festa, leite condensado, granulado, doce
+Pipoca | milho, cinema, estourar, panela, filme
+Coxinha | frango, salgado, massa, catupiry, frita
+Pão de queijo | Minas, polvilho, café, bolinha, forno
+Feijoada | preto, porco, sábado, couve, laranja
+Churrasco | carne, brasa, espeto, picanha, domingo
+Farofa | mandioca, farinha, seca, churrasco, bacon
+Vinagrete | tomate, cebola, churrasco, molho, picado
+Pastel | feira, fritar, massa, recheio, vento
+Caldo de cana | garapa, açúcar, pastel, feira, moer
+Tapioca | goma, Nordeste, branca, recheio, frigideira
+Açaí | roxo, Pará, tigela, granola, fruta
+Acarajé | Bahia, baiana, vatapá, camarão, dendê
+Moqueca | peixe, panela, dendê, coco, capixaba
+Strogonoff | creme de leite, batata palha, frango, arroz, champignon
+Lasanha | massa, camada, queijo, Garfield, molho
+Pizza | italiana, fatia, redonda, calabresa, queijo
+Hambúrguer | pão, carne, McDonald's, lanche, queijo
+Cachorro-quente | salsicha, pão, molho, mostarda, purê
+Batata frita | palito, óleo, ketchup, sal, McDonald's
+Sushi | japonês, peixe, cru, arroz, hashi
+Omelete | ovo, frigideira, bater, queijo, café da manhã
+Miojo | macarrão, três minutos, instantâneo, tempero, estudante
+Arroz | feijão, branco, grão, panela, japonês
+Feijão | arroz, grão, preto, panela de pressão, caldo
+Salada | alface, tomate, verde, saudável, dieta
+Abacaxi | coroa, espinho, fruta, amarelo, casca
+Banana | macaco, amarela, fruta, cacho, descascar
+Melancia | vermelha, verde, semente, fruta, Magali
+Jabuticaba | preta, árvore, fruta, bolinha, tronco
+Manga | fruta, amarela, fiapo, camisa, caroço
+Coco | água, praia, verde, canudo, coqueiro
+Pimenta | arder, vermelha, picante, molho, malagueta
+Alho | vampiro, dente, tempero, bafo, cebola
+Cebola | chorar, cortar, camada, tempero, Mônica
+Queijo | rato, leite, Minas, mussarela, amarelo
+Presunto | queijo, porco, fatia, misto, frios
+Manteiga | pão, passar, leite, margarina, derreter
+Requeijão | copo, cremoso, pão, passar, queijo
+Goiabada | Romeu e Julieta, queijo, vermelha, fruta, doce
+Paçoca | amendoim, junina, doce, esfarelar, rolha
+Rapadura | cana, dura, doce, mole, Nordeste
+Pudim | calda, leite condensado, furo, forma, sobremesa
+Sorvete | gelado, casquinha, bola, verão, picolé
+Bolo de cenoura | cobertura, chocolate, laranja, forno, legume
+Panetone | Natal, frutas cristalizadas, uva-passa, dezembro, caixa
+Café | preto, xícara, manhã, acordar, coador
+Chimarrão | gaúcho, erva, cuia, quente, bomba
+Caipirinha | limão, cachaça, açúcar, gelo, drinque
+Guaraná | refrigerante, Antarctica, Amazônia, lata, fruta
