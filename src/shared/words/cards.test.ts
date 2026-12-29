@@ -22,10 +22,21 @@ test.each([
   expect(() => parseDeck('lugares', line)).toThrow('Carta inválida')
 })
 
-test('every category has at least 40 cards and no word appears twice', () => {
+test('every category has at least 150 cards and no word appears twice', () => {
   for (const { id } of categories) {
-    expect(cards.filter((card) => card.category === id).length).toBeGreaterThanOrEqual(40)
+    expect(cards.filter((card) => card.category === id).length).toBeGreaterThanOrEqual(150)
   }
   const words = cards.map((card) => normalize(card.word))
   expect(words.filter((word, i) => words.indexOf(word) !== i)).toEqual([])
+})
+
+test('every card fits a small screen and no forbidden word is part of the word', () => {
+  const parts = (text: string) => normalize(text).split(/[\s-]+/).filter((part) => part.length > 3)
+  const problems = cards.filter(
+    ({ word, forbidden }) =>
+      word.length > 22 ||
+      parts(word).some((part) => part.length > 14) ||
+      forbidden.some((item) => item.length > 20 || parts(item).some((part) => parts(word).includes(part))),
+  )
+  expect(problems.map(({ word }) => word)).toEqual([])
 })

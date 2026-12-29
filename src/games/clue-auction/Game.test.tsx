@@ -114,6 +114,31 @@ test('a refresh keeps the bids, and pauses a proof', () => {
   expect(screen.getByRole('heading', { name: 'Jogo pausado' })).toBeTruthy()
 })
 
+test('only draws from the chosen categories, and needs at least one', () => {
+  for (const name of ['Pessoa', 'Lugar', 'Coisa', 'Obra', 'Bíblia']) {
+    fireEvent.click(screen.getByRole('checkbox', { name }))
+  }
+  expect(button('Começar partida')!.disabled).toBe(true)
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Bíblia' }))
+  openCard()
+  for (let i = 0; i < 5; i++) {
+    expect(screen.getByText('Bíblia, pista 1')).toBeTruthy()
+    tap('Trocar carta')
+  }
+})
+
+test('a match saved before categories existed continues with all of them', () => {
+  openCard()
+  const saved = JSON.parse(localStorage.getItem(key)!)
+  delete saved.settings.categories
+  delete saved.auction.settings.categories
+  cleanup()
+  localStorage.setItem(key, JSON.stringify(saved))
+  render(<Game />)
+  tap('Trocar carta')
+  expect(JSON.parse(localStorage.getItem(key)!).auction.settings.categories).toHaveLength(5)
+})
+
 test('opens setup when saved data is corrupt or refers to a deleted card', () => {
   openCard()
   const saved = JSON.parse(localStorage.getItem(key)!)

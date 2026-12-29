@@ -48,3 +48,103 @@ Bigode | barba, boca, pelo, homem, nariz
 Óculos | olho, enxergar, grau, lente, rosto
 Soluço | susto, garganta, água, parar, barulho
 Cócegas | rir, pé, barriga, dedo, axila
+Grupo da família | WhatsApp, bom dia, tia, figurinha, silenciar
+Papel higiênico | banheiro, rolo, folha dupla, limpar, vaso
+Ronco | dormir, barulho, noite, nariz, motor
+Amigo secreto | sortear, presente, dezembro, papelzinho, Natal
+Air fryer | fritar, óleo, batata, sem gordura, cesta
+Reunião | trabalho, Zoom, sala, chefe, e-mail
+Beijo | boca, língua, namorado, selinho, paixão
+Cartão de crédito | fatura, limite, parcela, senha, compra
+Futebol | bola, gol, time, onze, campo
+Chuva | água, nuvem, molhar, trovão, céu
+Chulé | pé, cheiro, sapato, queijo, meia
+Gravidez | barriga, nove meses, bebê, teste, enjoo
+Karaokê | cantar, microfone, desafinar, Evidências, bar
+Louça | lavar, pia, prato, detergente, esponja
+Meme | internet, engraçado, piada, compartilhar, imagem
+Multa | trânsito, radar, velocidade, pagar, guarda
+Papai Noel | barba, saco, trenó, presente, vermelho
+Espirro | nariz, saúde, gripe, lenço, alergia
+Home office | casa, trabalho, pijama, computador, reunião
+Barata | inseto, chinelo, voar, nojo, esgoto
+Ciúme | namorado, desconfiar, traição, raiva, possessivo
+Protetor solar | praia, pele, fator, queimar, verão
+Baralho | carta, truco, embaralhar, naipe, ás
+Delivery | iFood, entrega, motoboy, comida, aplicativo
+Mentira | verdade, Pinóquio, nariz, perna curta, abril
+Varal | roupa, secar, pregador, corda, quintal
+Festa surpresa | aniversário, esconder, segredo, gritar, luz apagada
+Insônia | dormir, noite, carneirinho, acordado, remédio
+Celular | ligar, tela, WhatsApp, bateria, bolso
+Salário | mês, dinheiro, trabalho, receber, quinto dia útil
+Esconde-esconde | contar, procurar, achar, criança, brincadeira
+Maquiagem | batom, rosto, base, pincel, olho
+Carona | carro, levar, dedo, estrada, amigo
+Bebê | fralda, chorar, mamadeira, nascer, colo
+Panela de pressão | feijão, chiar, explodir, tampa, vapor
+Signo | horóscopo, leão, nascimento, astrologia, mapa astral
+Pijama | dormir, noite, roupa, cama, listrado
+Telemarketing | ligar, vender, operadora, gerúndio, desligar
+Bingo | cartela, número, bola, idoso, gritar
+Desodorante | axila, suor, cheiro, spray, roll-on
+Arco-íris | sete cores, chuva, pote de ouro, céu, sol
+Ex-namorado | passado, terminar, stalkear, saudade, antigo
+Lixo | saco, jogar, cheiro, reciclar, caminhão
+Videogame | controle, jogar, PlayStation, Mario, console
+Gravata | terno, nó, pescoço, trabalho, casamento
+Chefe | mandar, trabalho, empresa, patrão, salário
+Ano-Novo | fogos, branco, dezembro, contagem, champanhe
+Febre | termômetro, quente, doente, testa, dipirona
+Ônibus | passageiro, ponto, catraca, cobrador, lotado
+Calça jeans | azul, Levi's, bolso, zíper, apertada
+Quebra-cabeça | peça, montar, encaixar, mil, imagem
+Massagem | costas, relaxar, óleo, mãos, ombro
+Avó | neto, bolo, tricô, mãe, idosa
+Liquidificador | suco, bater, vitamina, barulho, copo
+Instagram | foto, stories, seguidor, curtir, filtro
+Dívida | dever, Serasa, pagar, nome sujo, juros
+Superstição | gato preto, escada, azar, espelho, madeira
+Formatura | beca, diploma, baile, faculdade, capelo
+Salto alto | sapato, mulher, festa, equilíbrio, torcer
+Pedágio | estrada, pagar, cancela, carro, Sem Parar
+Careca | cabelo, cabeça, brilhar, lisa, peruca
+Áudio de WhatsApp | longo, ouvir, voz, gravar, acelerar
+Chá revelação | azul, rosa, bebê, sexo, balão
+Cobertor | frio, cama, orelha, dormir, quente
+Vergonha | corar, vermelho, esconder, tímido, mico
+Entrevista de emprego | currículo, nervoso, RH, vaga, contratar
+Biquíni | praia, verão, marquinha, piscina, calcinha
+Pneu furado | carro, macaco, estepe, borracharia, trocar
+Mesada | pai, dinheiro, criança, mês, filho
+Halloween | abóbora, fantasia, doces, travessura, outubro
+Sofá | sala, sentar, almofada, televisão, confortável
+Divórcio | casamento, separar, advogado, papel, ex
+Rato | queijo, esgoto, gato, rabo, Mickey
+Shampoo | cabelo, banho, condicionador, espuma, lavar
+Dominó | peça, ponto, bar, derrubar, idoso
+Podcast | ouvir, microfone, conversa, Spotify, episódio
+Ferro de passar | roupa, quente, vapor, amassado, camisa
+Primeiro encontro | jantar, nervoso, Tinder, roupa, conhecer
+Bocejo | sono, boca, abrir, contagioso, cansado
+Árvore de Natal | enfeite, bolinha, pinheiro, pisca-pisca, dezembro
+Dever de casa | escola, professor, estudar, tarefa, caderno
+Moeda | cara, coroa, metal, cofrinho, centavo
+Greve | parar, ônibus, sindicato, trabalhador, protesto
+Cueca | homem, roupa íntima, elástico, gaveta, calcinha
+Vôlei | saque, bola, Bernardinho, quadra, rede
+Escova de dentes | pasta, cerdas, banheiro, cárie, boca
+Abraço | apertar, carinho, amigo, corpo, urso
+Boné | cabeça, aba, sol, time, careca
+Sinuca | taco, bola, mesa, bar, caçapa
+Emoji | carinha, mensagem, WhatsApp, coração, amarelo
+Dia das Mães | maio, presente, almoço, domingo, flores
+Gêmeos | iguais, irmãos, dois, parto, idênticos
+Amarelinha | pular, céu, número, chão, pedra
+Aposentadoria | INSS, idoso, trabalho, descansar, idade
+Tapete | chão, sala, persa, pisar, Aladdin
+Yoga | alongar, postura, respirar, meditação, relaxar
+Formiga | açúcar, trabalhar, fila, inseto, picada
+Descarga | vaso, água, banheiro, apertar, xixi
+Depilação | cera, pelo, dor, perna, gilete
+Piercing | furo, umbigo, nariz, orelha, metal

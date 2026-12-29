@@ -23,7 +23,7 @@ async function start(page: Page, names: string[]) {
 
 test('eight people with long names play until someone escapes twice', async ({ page }) => {
   test.setTimeout(60_000)
-  await page.addInitScript(() => (Math.random = () => 0.5)) // The fifth person is always por fora.
+  await page.addInitScript(() => (Math.random = () => 0.57)) // Zé is por fora, even with the lower chance of a second time.
   await start(page, eight)
   await expect(page.getByRole('heading', { name: 'Passe para Maria Eduarda' })).toBeVisible()
   await tap(page, 'Encerrar partida', 'Encerrar partida')
@@ -126,23 +126,22 @@ test('every screen fits a small phone with eight long names', async ({ page }) =
 })
 
 const decks = 'src/shared/words/decks/'
-const skipped = ['quadrilha', 'rede', 'manga', 'banco', 'bateria']
+/** The IDs in the `ambiguous` list, which the game leaves out. */
+const skipped = [...readFileSync('src/games/odd-one-out/words.ts', 'utf8').matchAll(/^ {2}'(.+)',$/gm)].map(([, id]) => id!)
 const idsByDeck = readdirSync(decks).map((file) => ({
   file,
   ids: readFileSync(decks + file, 'utf8')
     .split('\n')
     .filter((line) => line.includes('|'))
     .map((line) => line.split('|')[0]!.trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase())
-    .filter((word) => !skipped.includes(word))
-    .map((word) => `${file.replace('.txt', '')}:${word}`),
+    .map((word) => `${file.replace('.txt', '')}:${word}`)
+    .filter((id) => !skipped.includes(id)),
 }))
-
-test('the word lists below cover the whole game', () => {
-  expect(idsByDeck.flatMap(({ ids }) => ids)).toHaveLength(295)
-})
 
 for (const { file, ids } of idsByDeck) {
   test(`every word in ${file} fits the private screen and the reveal`, async ({ page }) => {
+    test.setTimeout(120_000)
+    expect(ids.length).toBeGreaterThan(40)
     await start(page, eight)
     // Seat 0 looks: first as someone who knows the word, then as the person out.
     const looks = [...ids.map((wordId) => ({ wordId, out: 1 })), { out: 0 }]

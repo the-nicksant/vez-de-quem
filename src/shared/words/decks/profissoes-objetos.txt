@@ -48,3 +48,103 @@ Bússola | norte, direção, agulha, perdido, navegar
 Bicicleta | pedal, roda, andar, guidão, capacete
 Paraquedas | pular, avião, cair, céu, abrir
 Extintor | fogo, incêndio, vermelho, parede, apagar
+Psicólogo | terapia, divã, conversar, mente, Freud
+Caneta | escrever, tinta, Bic, papel, azul
+Goleiro | futebol, luva, defender, trave, pênalti
+Avião | voar, asa, piloto, aeroporto, céu
+Estagiário | empresa, café, faculdade, aprender, salário baixo
+Fone de ouvido | música, orelha, Bluetooth, som, fio
+Piano | tecla, preto e branco, Mozart, cauda, tocar
+Bailarina | sapatilha, ponta, balé, rosa, palco
+Skate | manobra, rodinha, prancha, rampa, Rayssa Leal
+Padre | missa, igreja, batina, confessar, casamento
+Impressora | papel, tinta, folha, cartucho, travar
+Aeromoça | avião, uniforme, lanche, voo, carrinho
+Hacker | computador, invadir, senha, capuz, sistema
+Mala | viagem, rodinha, roupa, aeroporto, despachar
+Arquiteto | projeto, casa, planta, desenho, Niemeyer
+Pipa | vento, linha, cerol, papagaio, voar
+Coveiro | cemitério, pá, enterrar, morto, caixão
+Calculadora | número, conta, matemática, somar, botão
+Porteiro | prédio, entrada, interfone, encomenda, morador
+Guitarra | rock, corda, elétrica, solo, Jimi Hendrix
+Espião | segredo, disfarce, 007, escuta, missão
+Termômetro | febre, temperatura, axila, mercúrio, grau
+Pescador | peixe, vara, mentira, barco, rede
+Lâmpada | luz, ideia, acender, Thomas Edison, gênio
+Gari | lixo, rua, laranja, varrer, caminhão
+Espada | cavaleiro, lâmina, samurai, luta, medieval
+Vidente | bola de cristal, futuro, cartas, adivinhar, mão
+Aspirador de pó | sujeira, chão, limpar, barulho, tapete
+Personal trainer | academia, treino, músculo, exercício, aluno
+Submarino | oceano, fundo, periscópio, amarelo, militar
+Maestro | orquestra, batuta, músico, reger, concerto
+Drone | voar, filmar, hélice, controle, câmera
+Costureira | agulha, linha, roupa, vestido, máquina
+Algemas | polícia, preso, pulso, chave, bandido
+Engenheiro | obra, cálculo, capacete, ponte, matemática
+Ímã | geladeira, metal, grudar, polo, atrair
+Marinheiro | navio, barco, Popeye, âncora, porto
+Garfo | faca, comer, espetar, macarrão, talher
+Motoboy | entrega, capacete, pizza, trânsito, iFood
+Urso de pelúcia | abraçar, macio, criança, dormir, presente
+Cientista | laboratório, jaleco, experimento, Einstein, maluco
+Cofre | dinheiro, banco, segredo, ladrão, joias
+Salva-vidas | praia, afogar, apito, sunga, piscina
+Ar-condicionado | frio, calor, controle, escritório, temperatura
+Político | eleição, voto, promessa, Brasília, deputado
+Lápis | escrever, borracha, apontador, grafite, papel
+Agiota | dinheiro, juros, emprestar, cobrar, ameaça
+Muleta | perna, quebrada, andar, gesso, apoio
+Vendedor | loja, comissão, cliente, comprar, convencer
+Telescópio | estrela, Lua, céu, planeta, longe
+Jardineiro | flor, grama, podar, planta, regar
+Trator | fazenda, terra, roda, arar, amarelo
+DJ | festa, mixar, fone, balada, música
+Mapa | tesouro, país, lugar, GPS, geografia
+Babá | criança, cuidar, pais, mamadeira, uniforme
+Saca-rolhas | vinho, abrir, garrafa, espiral, girar
+Soldado | guerra, exército, farda, arma, capacete
+Ambulância | sirene, hospital, emergência, maca, 192
+YouTuber | vídeo, canal, inscrito, sininho, gravar
+Patins | rodinha, gelo, equilíbrio, pé, cair
+Caminhoneiro | estrada, carga, frete, boleia, diesel
+Pente | cabelo, piolho, dentes, bolso, careca
+Atriz | novela, palco, filme, Fernanda Montenegro, decorar
+Chave de fenda | parafuso, apertar, ferramenta, girar, caixa
+Nutricionista | dieta, comida, saudável, peso, salada
+Violino | arco, corda, orquestra, queixo, triste
+Flanelinha | carro, vaga, rua, moeda, estacionar
+Computador | teclado, mouse, tela, internet, programa
+Vaqueiro | boi, cavalo, chapéu, laço, gado
+Guarda-roupa | cabide, porta, vestido, quarto, gaveta
+Papa | Vaticano, Roma, branco, batina, católico
+Dicionário | palavra, significado, livro, Aurélio, letra
+Equilibrista | corda bamba, circo, cair, vara, altura
+Seringa | agulha, injeção, sangue, vacina, enfermeira
+Técnico de futebol | banco, time, escalação, gritar, treinador
+Canudo | sugar, plástico, copo, suco, tartaruga
+Programador | computador, código, café, bug, software
+Robô | máquina, metal, futuro, inteligência, lata
+Confeiteiro | bolo, doce, glacê, chantilly, casamento
+Arco e flecha | alvo, Robin Hood, indígena, mirar, cupido
+Guia turístico | viagem, passeio, grupo, bandeirinha, museu
+Lupa | aumentar, detetive, vidro, formiga, Sherlock
+Dublê | cena, perigo, ator, filme, ação
+Secador de cabelo | quente, vento, molhado, salão, barulho
+Pintor | quadro, tinta, pincel, Picasso, parede
+Sino | igreja, tocar, badalo, Natal, escola
+Barman | drinque, coquetel, balcão, bebida, copo
+Cadeira de rodas | andar, rampa, empurrar, sentar, hospital
+Foguete | espaço, lançar, NASA, astronauta, Lua
+Cantor | microfone, palco, voz, música, show
+Corretor de imóveis | vender, casa, apartamento, chave, visita
+Carrinho de mão | obra, pedreiro, areia, roda, empurrar
+Raquete | tênis, bater, mosquito, bolinha, rede
+Escritor | livro, história, autor, caneta, romance
+Apito | juiz, soprar, barulho, futebol, trânsito
+Cadeira de praia | areia, sol, sentar, guarda-sol, dobrar
+Fisioterapeuta | joelho, reabilitação, exercício, lesão, maca
+Gilete | barba, raspar, lâmina, perna, azul
+Boneca | menina, Barbie, brincar, cabelo, vestido
+Helicóptero | voar, girar, barulho, polícia, resgate

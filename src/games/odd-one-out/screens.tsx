@@ -3,7 +3,8 @@ import type { KeyboardEvent, ReactNode } from 'react'
 import { FitText, splitLines } from '../../shared/FitText'
 import { Icon } from '../../shared/Icon'
 import { Choice, QuitScreen } from '../../shared/match-ui'
-import { CategoryPicker } from '../../shared/words/CategoryPicker'
+import { CategoryPicker } from '../../shared/CategoryPicker'
+import { categories } from '../../shared/words/cards'
 import { candidates, maxPeople, namesProblem, ranking, winner } from './round'
 import type { Match, Settings } from './round'
 
@@ -98,8 +99,9 @@ export function Setup(props: { initial: Settings; onStart: (settings: Settings) 
           onChange={(target) => setSettings({ ...settings, target })}
         />
         <CategoryPicker
+          categories={categories}
           selected={settings.categories}
-          onChange={(categories) => setSettings({ ...settings, categories })}
+          onChange={(selected) => setSettings({ ...settings, categories: selected })}
         />
         {problem && <p role="alert">{problem}</p>}
         <button className="block big" disabled={settings.categories.length === 0}>

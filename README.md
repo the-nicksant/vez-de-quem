@@ -14,17 +14,17 @@ Get your team to guess the word without saying any of the five forbidden ones, w
 - **Pular:** the first skip in a turn is free. Each one after that gives the other team a point.
 - **Não pode!:** you said a forbidden word, so the other team scores a point.
 
-At the end of a turn, the group can correct any result before it counts. The game has 300 original cards in six categories.
+At the end of a turn, the group can correct any result before it counts. The game has 900 original cards in six categories.
 
 ## Quem dá menos?
 
-A clue auction. Each card hides a person, place, thing or work (a film, book, song or show), described by eight clues from hardest to easiest. Everyone sees the first clue.
+A clue auction. Each card hides a person, place, thing, work (a film, book, song or show) or something from the Bible, described by eight clues from hardest to easiest. Everyone sees the first clue.
 
 1. **Bid:** teams take turns saying how many clues they need, each time fewer than the last bid.
 2. **Prova!:** if you doubt the other team, make them prove it. They open only the clues they bid, and have 60 seconds to give one answer.
 3. **Steal:** the team that doubted can then give a different answer.
 
-A correct answer is worth 8 points with one clue, down to 1 point with all eight, whether proved or stolen. If nobody gets it, the team that doubted scores 1. The game has 60 original cards in four categories, with sources for their facts.
+A correct answer is worth 8 points with one clue, down to 1 point with all eight, whether proved or stolen. If nobody gets it, the team that doubted scores 1. The game has 150 original cards in five categories, with sources for their facts. Any category can be turned off before a match.
 
 ## Quem tá por fora?
 
@@ -34,7 +34,9 @@ A bluffing game for 3 to 8 people, each playing for themselves. The phone goes a
 2. **Point:** count to three, and everyone points at a suspect together. If the most-pointed person is tied, point again among those tied. A second tie is an escape.
 3. **Last chance:** a person who is caught can still say what they think the word is.
 
-Escaping, or being caught and guessing the word, is worth 2 points. If the guess is wrong, everyone who pointed correctly scores 1. The game uses 295 of the Palavra Vetada words, leaving out five that have two common meanings.
+Escaping, or being caught and guessing the word, is worth 2 points. If the guess is wrong, everyone who pointed correctly scores 1. The draw remembers who has been out: the more often it was you, the less likely you are to be next, but nobody is ever ruled out.
+
+The game uses 893 of the Palavra Vetada words, leaving out seven that have two common meanings. A word seen in one of these two games does not come back in the other until the chosen categories run out.
 
 ## Run it locally
 
@@ -62,7 +64,7 @@ Cards are plain text files, and `npm test` reports badly written or repeated one
 Brigadeiro | chocolate, festa, leite condensado, granulado, doce
 ```
 
-The words also appear in **Quem tá por fora?**. If a new word has two common meanings, add it to the exclusions in [`words.ts`](src/games/odd-one-out/words.ts). Adding or removing words also changes the total of 295 checked in [`round.test.ts`](src/games/odd-one-out/round.test.ts) and [`odd-one-out.spec.ts`](e2e/odd-one-out.spec.ts).
+The words also appear in **Quem tá por fora?**. If a new word has two common meanings, add it to the exclusions in [`words.ts`](src/games/odd-one-out/words.ts). To write many cards at once in Claude Code, ask for the [`criador-de-cartas`](.claude/agents/criador-de-cartas.md) agent, which knows these rules.
 
 **Quem dá menos?** cards are in [`src/games/clue-auction/decks`](src/games/clue-auction/decks), separated by a blank line. Each has the answer, eight clues from hardest to easiest, and at least one source:
 

@@ -166,6 +166,31 @@ test('locking the phone or refreshing covers the word for the same person', () =
   hidden()
 })
 
+test('remembers who was out after the match ends, and opens rounds saved before it did', () => {
+  start()
+  const name = people[match().out]!.toLowerCase()
+  tap('Encerrar partida', 'Encerrar partida', 'Começar partida')
+  expect(match().outs).toHaveLength(2)
+  expect(match().outs[0]).toBe(name)
+
+  cleanup()
+  const saved = JSON.parse(localStorage.getItem(key)!)
+  delete saved.outs
+  delete saved.match.outs
+  localStorage.setItem(key, JSON.stringify(saved))
+  render(<Game />)
+  expect(heading()).toBe('Passe para Ana')
+})
+
+test('does not draw a word already seen in the other game', () => {
+  cleanup()
+  const left = words.at(-1)!.id
+  localStorage.setItem('palavras-usadas:v1', JSON.stringify(words.map(({ id }) => id).filter((id) => id !== left)))
+  render(<Game />)
+  start()
+  expect(match().wordId).toBe(left)
+})
+
 test('opens setup when saved data is corrupt or refers to a deleted word', () => {
   start()
   const saved = JSON.parse(localStorage.getItem(key)!)

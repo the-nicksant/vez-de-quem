@@ -48,3 +48,103 @@ Zoológico | animal, jaula, leão, girafa, visitar
 Aquário | peixe, água, vidro, signo, tubarão
 Castelo | rei, princesa, torre, medieval, Disney
 Lua | céu, noite, astronauta, cheia, satélite
+Paris | Torre Eiffel, França, romance, croissant, Louvre
+Banheiro | vaso, xixi, chuveiro, pia, papel higiênico
+Egito | pirâmide, faraó, múmia, Nilo, deserto
+Pet shop | cachorro, ração, banho, tosa, gato
+Boliche | pino, bola, strike, sapato, pista
+Marte | planeta, vermelho, robô, foguete, alienígena
+Escritório | mesa, computador, trabalho, reunião, ar-condicionado
+Japão | sushi, Tóquio, samurai, anime, cerejeira
+Casa mal-assombrada | fantasma, medo, velha, barulho, terror
+Cartório | assinatura, carimbo, firma, documento, casamento
+Las Vegas | cassino, deserto, aposta, casamento, hotel
+Praça | banco, árvore, pombo, coreto, cidade
+Navio de cruzeiro | piscina, mar, férias, buffet, cabine
+Inferno | diabo, fogo, quente, pecado, céu
+Drive-thru | McDonald's, carro, janela, pedido, lanche
+Nova York | Estados Unidos, táxi amarelo, Times Square, maçã, Central Park
+Maternidade | bebê, parto, mãe, hospital, nascer
+Colmeia | abelha, mel, rainha, enxame, ferrão
+Labirinto | perdido, saída, Minotauro, parede, caminho
+Argentina | Messi, tango, Buenos Aires, Maradona, vizinho
+Churrascaria | rodízio, picanha, espeto, garçom, carne
+Estação espacial | astronauta, gravidade, órbita, NASA, flutuar
+Provador | roupa, loja, espelho, cortina, experimentar
+Polo Norte | gelo, urso, Papai Noel, frio, neve
+Túnel | escuro, carro, luz, montanha, metrô
+Banca de jornal | revista, gibi, rua, figurinha, notícia
+Veneza | gôndola, canal, Itália, água, máscara
+Parque aquático | toboágua, piscina, boia, sunga, família
+Cozinha | fogão, comida, geladeira, panela, pia
+México | tequila, sombrero, pimenta, taco, mariachi
+Quartel | soldado, exército, farda, marchar, sargento
+Casa na árvore | criança, madeira, escada, clubinho, brincar
+Machu Picchu | Peru, inca, montanha, lhama, trilha
+Brechó | roupa, usada, barato, antigo, segunda mão
+Sauna | vapor, calor, suar, toalha, madeira
+Austrália | canguru, coala, Sydney, surfe, longe
+Autoescola | dirigir, baliza, prova, carteira, instrutor
+Triângulo das Bermudas | avião, sumir, navio, mistério, mar
+Garagem | carro, portão, banda, guardar, casa
+Vaticano | papa, Roma, igreja, menor país, Itália
+Playground | criança, escorregador, balanço, parque, brincar
+Vinícola | vinho, uva, barril, taça, degustar
+Londres | Big Ben, Inglaterra, chuva, realeza, ônibus vermelho
+Sala de espera | revista, médico, sentar, demora, recepção
+Lago | água, pato, pescar, pedalinho, parado
+Fábrica | operário, máquina, chaminé, produção, carro
+Paraguai | muamba, fronteira, Assunção, compras, importado
+Camarim | artista, espelho, maquiagem, show, famoso
+África | safári, leão, continente, Egito, savana
+Papelaria | caderno, lápis, escola, xerox, caneta
+Convento | freira, hábito, rezar, silêncio, madre
+Hollywood | cinema, letreiro, ator, Los Angeles, fama
+Galinheiro | ovo, galo, raposa, milho, poleiro
+Estrada | carro, asfalto, viagem, pedágio, caminhão
+Iglu | gelo, bloco, frio, neve, redondo
+Laboratório | cientista, tubo de ensaio, sangue, exame, jaleco
+Portugal | Lisboa, bacalhau, Cristiano Ronaldo, Cabral, fado
+Cassino | aposta, roleta, ficha, Las Vegas, caça-níquel
+Vestiário | trocar, armário, jogador, chuveiro, roupa
+Fundo do mar | peixe, escuro, Bob Esponja, mergulho, tesouro
+Rio de Janeiro | Cristo, praia, Carnaval, calor, carioca
+Cafeteria | Starbucks, xícara, expresso, bolo, notebook
+Porão | escuro, subsolo, velharia, terror, casa
+Índia | vaca, Taj Mahal, curry, elefante, Ganges
+Lan house | computador, internet, jogo, pagar, anos 2000
+Pântano | Shrek, lama, jacaré, sapo, mosquito
+Roma | Coliseu, Itália, papa, gladiador, império
+Creche | criança, fralda, mãe, soneca, escola
+Autódromo | corrida, Interlagos, piloto, pista, Fórmula 1
+Havaí | surfe, ilha, colar, hula, vulcão
+Quintal | casa, cachorro, árvore, varal, fundos
+Floricultura | rosa, buquê, planta, namorada, vaso
+Disney | Mickey, Orlando, castelo, parque, princesa
+Camarote | show, VIP, Carnaval, caro, vista
+São Paulo | cidade, trânsito, garoa, Ibirapuera, metrô
+Ringue | boxe, luta, corda, gongo, nocaute
+Estados Unidos | Nova York, dólar, hambúrguer, americano, bandeira
+Horta | alface, plantar, regar, verdura, terra
+Ferro-velho | sucata, carro, peça, ferrugem, metal
+Grécia | deuses, ilha, Atenas, azul, filosofia
+Kitnet | apartamento, pequena, estudante, aluguel, solteiro
+Cabana | madeira, mato, lareira, lenhador, montanha
+Jamaica | reggae, Bob Marley, Caribe, Bolt, rastafári
+Prefeitura | cidade, IPTU, político, obra, eleição
+Fliperama | moeda, jogo, máquina, botão, anos 90
+Suíça | chocolate, relógio, Alpes, queijo, canivete
+Loja de brinquedos | criança, boneca, presente, Natal, carrinho
+China | muralha, população, dragão, Pequim, panda
+Spa | massagem, relaxar, banheira, luxo, descanso
+Varanda | apartamento, rede, vista, planta, sacada
+Dubai | arranha-céu, rico, deserto, ouro, luxo
+Asilo | idoso, velho, cuidador, visita, avós
+Céu | azul, nuvem, estrela, sol, inferno
+Hostel | mochileiro, beliche, barato, viagem, compartilhado
+Espanha | tourada, Madri, flamenco, Barcelona, paella
+Joalheria | ouro, anel, vitrine, diamante, colar
+Rússia | frio, vodca, Moscou, neve, matriosca
+Amsterdã | bicicleta, canal, Holanda, tulipa, museu
+Planetário | estrelas, cúpula, céu, escuro, projeção
+Jerusalém | Jesus, Israel, muro, sagrada, religião

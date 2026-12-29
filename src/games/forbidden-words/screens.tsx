@@ -4,7 +4,8 @@ import { Icon } from '../../shared/Icon'
 import { Choice, QuitScreen, Score, TeamFields, teamNames } from '../../shared/match-ui'
 import { other } from '../../shared/teams'
 import type { Team } from '../../shared/teams'
-import { CategoryPicker } from '../../shared/words/CategoryPicker'
+import { CategoryPicker } from '../../shared/CategoryPicker'
+import { categories } from '../../shared/words/cards'
 import type { Card } from '../../shared/words/cards'
 import { currentTeam, turnPoints } from './match'
 import type { Match, Result, Settings } from './match'
@@ -64,8 +65,9 @@ export function Setup(props: { initial: Settings; onStart: (settings: Settings) 
           onChange={(target) => setSettings({ ...settings, target })}
         />
         <CategoryPicker
+          categories={categories}
           selected={settings.categories}
-          onChange={(categories) => setSettings({ ...settings, categories })}
+          onChange={(selected) => setSettings({ ...settings, categories: selected })}
         />
         <button className="block big" disabled={settings.categories.length === 0}>
           Começar partida

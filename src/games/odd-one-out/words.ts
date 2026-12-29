@@ -8,12 +8,14 @@ export interface Word {
 }
 
 /** Two common meanings: an honest clue about the other one would look like a bluff. */
-const ambiguous = new Set([
+export const ambiguous = new Set([
   'brasil:quadrilha',
+  'brasil:evidencias',
   'brasil:rede',
   'comida:manga',
   'lugares:banco',
   'profissoes-objetos:bateria',
+  'profissoes-objetos:pintor',
 ])
 
 export const words: Word[] = cards

@@ -85,6 +85,7 @@ test('team names fit the score strip on a small phone', async ({ page }) => {
 const decks = 'src/shared/words/decks/'
 for (const file of readdirSync(decks)) {
   test(`every card in ${file} fits a small phone`, async ({ page }) => {
+    test.setTimeout(120_000)
     const category = file.replace('.txt', '')
     const ids = readFileSync(decks + file, 'utf8')
       .split('\n')

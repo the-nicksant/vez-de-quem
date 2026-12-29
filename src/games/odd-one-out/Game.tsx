@@ -3,8 +3,8 @@ import { useTurnClock } from '../../shared/useTurnClock'
 import { useWakeLock } from '../../shared/useWakeLock'
 import { categories } from '../../shared/words/cards'
 import {
-  accuse, cover, createMatch, finish, judge, look, lookAgain, nextRound, passOn, redeal, rematch,
-  showWord, startPointing, tie,
+  accuse, cover, createMatch, finish, judge, look, lookAgain, nextRound, outsOfGroup, passOn, redeal,
+  rematch, showWord, startPointing, tie,
 } from './round'
 import type { Match, Settings } from './round'
 import { loadSaved, saveGame } from './saved'
@@ -26,7 +26,8 @@ export function Game() {
     const previous = latest.current
     if (next === previous.match && settings === previous.settings) return
     const used = next?.used ?? previous.match?.used ?? previous.used
-    latest.current = { settings, used, match: next }
+    const outs = next?.outs ?? previous.match?.outs ?? previous.outs
+    latest.current = { settings, used, outs, match: next }
     // Saved immediately: a phone may freeze the page before React renders again.
     saveGame(latest.current)
     setSaved(latest.current)
@@ -54,7 +55,8 @@ export function Game() {
         initial={saved.settings}
         onStart={(settings) => {
           lastTap.current = Date.now()
-          commit(createMatch(settings, saved.used, words, Math.random), settings)
+          const outs = outsOfGroup(settings.names, { names: saved.settings.names, outs: saved.outs })
+          commit(createMatch(settings, saved.used, words, Math.random, outs), settings)
         }}
       />
     )

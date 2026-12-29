@@ -52,7 +52,7 @@ The match is checked only after both teams have had the same number of turns. If
 ### Cards
 
 - Each card has one word, exactly five distinct forbidden words and one category.
-- The first deck has 300 cards, 50 in each category: Dia a dia, Comida, Lugares, Filmes e TV, Brasil, Profissões e objetos.
+- The first deck had 300 cards. Since 2026-12-29 it has 900, 150 in each category: Dia a dia, Comida, Lugares, Filmes e TV, Brasil, Profissões e objetos.
 - A card does not repeat until every card in the selected categories has been shown, including across matches on the same phone. A card never repeats within a turn unless the turn uses the entire selection.
 - Cards live in plain text files, one per line, so they can be edited without programming.
 

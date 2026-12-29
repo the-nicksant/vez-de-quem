@@ -41,7 +41,16 @@ When a round ends with one person alone in the lead at or above the target, that
 
 ### Chance
 
-The person por fora and the starter are each drawn evenly and independently every round. The same person can be por fora twice in a row. Any "fairer" order would let players rule someone out.
+The starter is drawn evenly every round, regardless of who is por fora.
+
+The person por fora is drawn with weights, changed on 2026-12-29 after a playtest in which one person was never por fora in about ten rounds and another was four times in a row:
+
+- Everyone starts with the same chance. Each time someone has been por fora more than the person who has been least, their chance halves, at most twice.
+- Whoever was por fora in the last round has their chance halved once more.
+- Nobody reaches zero, so the group can never rule a person out.
+- The past is kept between matches while the group has the same names, in any order. It restarts when someone joins or leaves. Cancelled rounds do not count.
+
+With four people and 12 rounds, an even draw leaves someone out of the role on 12.6% of nights and gives someone four in a row on 10.8%. A test checks that each now happens on under 1%.
 
 ## Keeping the secret
 
@@ -66,9 +75,9 @@ The person por fora and the starter are each drawn evenly and independently ever
 
 ## Words
 
-The game reuses Palavra Vetada's words and categories, without the forbidden words. Five are left out because they have two common meanings and would make honest players look guilty: Quadrilha, Rede, Manga, Banco and Bateria. That leaves 295.
+The game reuses Palavra Vetada's words and categories, without the forbidden words. Seven are left out because they have two common meanings and would make honest players look guilty: Quadrilha, Rede, Manga, Banco, Bateria, Evidências and Pintor. That leaves 893 of 900.
 
-A word does not repeat until its selected pool runs out. Used words are tracked separately from Palavra Vetada.
+A word does not repeat until its selected pool runs out. Used words are shared with Palavra Vetada, under `palavras-usadas:v1`, so a word seen in one game does not come back in the other.
 
 ## Architecture
 
@@ -77,7 +86,7 @@ A folder, `src/games/odd-one-out/`, plus one registry entry with ID `quem-ta-por
 | File | Responsibility |
 |---|---|
 | `round.ts` | All rules, as pure functions |
-| `words.ts` | The word pool and the five exclusions |
+| `words.ts` | The word pool and the exclusions |
 | `saved.ts` | Names, settings, used words and the match, under `quem-ta-por-fora:v1` |
 | `Game.tsx` | Connects rules, screens, storage and phone features |
 | `screens.tsx` | Displays state and reports taps |
@@ -102,7 +111,7 @@ The existing lambe-lambe style, checked at 320 × 568.
 
 ## Testing
 
-- Unit: even draws with a fixed random source, passing order, ties, every row of the points table, leader ties and word reuse.
+- Unit: weighted draws with a fixed random source, passing order, ties, every row of the points table, leader ties and word reuse.
 - Secrecy: the word is not in the page on any non-private screen, and both private screens have the same structure and colours.
 - Component: full rounds for an escape, a guess and a catch; restoring; reviewing a word.
 - Browser at 320 × 568: a full match with 8 long names, offline opening, and every word fitting the private screen.

@@ -1,4 +1,5 @@
 import { normalize } from '../../shared/text'
+import biblia from './decks/biblia.txt?raw'
 import coisa from './decks/coisa.txt?raw'
 import lugar from './decks/lugar.txt?raw'
 import obra from './decks/obra.txt?raw'
@@ -8,7 +9,15 @@ export const clueCount = 8
 /** Keeps eight clues on a 320 px wide phone without scrolling. */
 export const maxClueLength = 70
 
-export type CategoryId = 'pessoa' | 'lugar' | 'coisa' | 'obra'
+export const categories = [
+  { id: 'pessoa', name: 'Pessoa' },
+  { id: 'lugar', name: 'Lugar' },
+  { id: 'coisa', name: 'Coisa' },
+  { id: 'obra', name: 'Obra' },
+  { id: 'biblia', name: 'Bíblia' },
+] as const
+
+export type CategoryId = (typeof categories)[number]['id']
 
 export interface Card {
   id: string
@@ -55,16 +64,14 @@ export function parseDeck(category: CategoryId, text: string): Card[] {
     })
 }
 
-export const categoryNames: Record<CategoryId, string> = {
-  pessoa: 'Pessoa',
-  lugar: 'Lugar',
-  coisa: 'Coisa',
-  obra: 'Obra',
-}
+export const categoryNames = Object.fromEntries(
+  categories.map(({ id, name }) => [id, name]),
+) as Record<CategoryId, string>
 
 export const cards: Card[] = [
   ...parseDeck('pessoa', pessoa),
   ...parseDeck('lugar', lugar),
   ...parseDeck('coisa', coisa),
   ...parseDeck('obra', obra),
+  ...parseDeck('biblia', biblia),
 ]

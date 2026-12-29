@@ -1,37 +1,3 @@
-Cidade de Deus
-Vim de um livro com o mesmo nome.
-Estreei no Brasil em agosto de 2002.
-Recebi quatro indicações ao Oscar.
-Meu narrador sonha em ser fotógrafo.
-Fernando Meirelles me dirigiu.
-Começo com uma galinha em fuga.
-Buscapé conta a minha história.
-Em mim, Dadinho vira Zé Pequeno.
-fonte: https://pt.wikipedia.org/wiki/Cidade_de_Deus_(filme)
-
-O Auto da Compadecida
-Nasci no teatro, nos anos 1950.
-Virei minissérie antes de virar filme.
-Fui filmado na Paraíba.
-Tenho um padeiro, um bispo e um cangaceiro.
-Nossa Senhora aparece para defender os personagens.
-Minha história foi criada por Ariano Suassuna.
-Matheus Nachtergaele e Selton Mello formam minha dupla.
-Meus heróis são João Grilo e Chicó.
-fonte: https://pt.wikipedia.org/wiki/O_Auto_da_Compadecida_(filme)
-fonte: https://pt.wikipedia.org/wiki/Auto_da_Compadecida
-
-Central do Brasil
-Meu ator mirim era engraxate quando foi descoberto.
-Ganhei o Urso de Ouro em Berlim.
-Uma carona de caminhão faz parte da minha viagem.
-Walter Salles me dirigiu.
-Um menino procura o pai no Nordeste.
-Minha protagonista escreve cartas para quem não sabe escrever.
-Rendi a Fernanda Montenegro uma indicação ao Oscar.
-Tenho o nome de uma estação de trem do Rio.
-fonte: https://pt.wikipedia.org/wiki/Central_do_Brasil_(filme)
-
 Titanic
 Boa parte de mim foi filmada no México.
 Meu diretor mergulhou até o lugar da história real.
@@ -79,17 +45,6 @@ fonte: https://pt.wikipedia.org/wiki/Harry_Potter
 fonte: https://pt.wikipedia.org/wiki/Hogwarts
 fonte: https://pt.wikipedia.org/wiki/Harry_Potter_(personagem)
 
-Dom Casmurro
-Fui publicado na virada do século XIX para o XX.
-Meu narrador quase virou padre.
-Falo muito de ciúme.
-Machado de Assis me escreveu.
-Escobar é o melhor amigo do meu narrador.
-Uma personagem minha tem olhos de ressaca.
-Bentinho é o meu narrador.
-Há mais de um século discutem se Capitu traiu.
-fonte: https://pt.wikipedia.org/wiki/Dom_Casmurro
-
 O Pequeno Príncipe
 Meu autor era piloto de avião.
 Fui publicado primeiro nos Estados Unidos.
@@ -102,29 +57,6 @@ Meu herói mora em um asteroide.
 fonte: https://pt.wikipedia.org/wiki/Le_Petit_Prince
 fonte: https://pt.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry
 fonte: https://en.wikipedia.org/wiki/The_Little_Prince
-
-Garota de Ipanema
-Quase me chamei Menina que Passa.
-Nasci em 1962.
-Helô Pinheiro me inspirou.
-Ganhei um Grammy com Astrud Gilberto e Stan Getz.
-Frank Sinatra também me gravou.
-Sou um clássico da bossa nova.
-Tom Jobim e Vinicius de Moraes me compuseram.
-Falo de uma moça bonita andando para a praia.
-fonte: https://pt.wikipedia.org/wiki/Garota_de_Ipanema
-
-Aquarela do Brasil
-Fui composta em uma noite de chuva.
-Francisco Alves fez minha primeira gravação.
-Apareci em um filme da Disney com Zé Carioca.
-Inspirei o nome de um filme de Terry Gilliam.
-Nasci em 1939.
-Ary Barroso me compôs.
-Inaugurei o samba-exaltação.
-Sou um samba famoso que elogia o país inteiro.
-fonte: https://pt.wikipedia.org/wiki/Aquarela_do_Brasil
-fonte: https://en.wikipedia.org/wiki/Brazil_(1985_film)
 
 Os Simpsons
 Comecei em curtas de um programa de humor.
@@ -161,14 +93,247 @@ Magali come muito, e Cascão foge da água.
 Minha dentuça bate com um coelho de pelúcia.
 fonte: https://pt.wikipedia.org/wiki/Turma_da_M%C3%B4nica
 
-Dom Quixote
-Meu autor foi soldado e já esteve preso.
-Minha primeira parte saiu em 1605.
-Sou considerado o primeiro romance moderno.
-Meu herói enlouquece de tanto ler.
-Dulcineia é a amada do meu herói.
-Rocinante é um cavalo magro em mim.
-Sancho Pança é o escudeiro.
-Meu herói luta contra moinhos de vento.
-fonte: https://pt.wikipedia.org/wiki/Dom_Quixote
-fonte: https://pt.wikipedia.org/wiki/Miguel_de_Cervantes
+Shrek
+Nasci de um livro infantil ilustrado.
+Ganhei o primeiro Oscar de melhor animação.
+Bussunda dublou meu herói no Brasil.
+Faço piada com os contos de fadas.
+Um gato de botas aparece na minha continuação.
+Meu herói mora em um pântano.
+Um burro falante não para quieto em mim.
+Meu herói é um ogro verde que se casa com Fiona.
+fonte: https://pt.wikipedia.org/wiki/Shrek
+
+Frozen
+Fui inspirado em um conto de Andersen.
+Ganhei dois Oscars.
+Minha história se passa em Arendelle.
+Uma rena chamada Sven faz parte de mim.
+Minhas protagonistas são duas irmãs.
+Crianças cantaram Livre Estou sem parar.
+Meu boneco de neve se chama Olaf.
+Elsa e Anna são minhas princesas.
+fonte: https://pt.wikipedia.org/wiki/Frozen_(2013)
+
+Toy Story
+Fui o primeiro longa feito todo por computador.
+Estreei em 1995.
+Minha continuação quase foi apagada por engano.
+Sid é o vizinho malvado.
+O menino da minha história se chama Andy.
+Meus personagens fingem não ter vida perto de gente.
+Um deles diz: Ao infinito e além!
+Woody e Buzz são meus heróis.
+fonte: https://pt.wikipedia.org/wiki/Toy_Story
+
+Procurando Nemo
+Ganhei o Oscar de melhor animação em 2004.
+Minha história se passa na Austrália.
+Meus tubarões tentam parar de comer peixe.
+Tartarugas pegam carona em uma corrente do mar.
+Um aquário de dentista é cenário meu.
+Um pai atravessa o oceano atrás do filho.
+Dory ajuda na busca e esquece tudo.
+Meu herói é um peixe-palhaço.
+fonte: https://pt.wikipedia.org/wiki/Finding_Nemo
+
+Homem-Aranha
+Nasci nos quadrinhos, em 1962.
+Stan Lee e Steve Ditko me criaram.
+Meu herói trabalha como fotógrafo.
+Ele foi criado pelos tios.
+Tobey Maguire e Tom Holland já viveram meu herói.
+Grandes poderes trazem grandes responsabilidades.
+O Duende Verde é um dos meus vilões.
+Peter Parker solta teias e escala paredes.
+fonte: https://pt.wikipedia.org/wiki/Homem-Aranha
+
+Batman
+Nasci nos quadrinhos, em 1939.
+Meu herói não tem superpoderes.
+Ele perdeu os pais quando era criança.
+George Clooney já usou a roupa dele.
+Alfred é o mordomo da casa.
+Gotham é a cidade que ele protege.
+Coringa é o grande inimigo dele.
+Bruce Wayne é o meu homem-morcego.
+fonte: https://pt.wikipedia.org/wiki/Batman
+
+Friends
+Quase me chamei Insomnia Cafe.
+Tive dez temporadas.
+Brad Pitt e Julia Roberts já fizeram participação.
+Minha abertura tem um chafariz e um sofá.
+Os personagens vivem tomando café.
+Um deles é paleontólogo e se casou três vezes.
+Smelly Cat é uma das minhas músicas.
+Ross, Rachel, Monica, Chandler, Joey e Phoebe moram em mim.
+fonte: https://pt.wikipedia.org/wiki/Friends
+
+Stranger Things
+Meus criadores são irmãos gêmeos.
+Fui recusada por várias emissoras.
+Fiz uma música antiga de Kate Bush voltar às paradas.
+Minha história se passa nos anos 1980.
+Hawkins é a minha cidade.
+Luzinhas de Natal servem para conversar em mim.
+O Mundo Invertido é cheio de monstros.
+Eleven tem poderes e adora waffle.
+fonte: https://pt.wikipedia.org/wiki/Stranger_Things
+
+Round 6
+Meu criador esperou mais de dez anos para me lançar.
+Em inglês, meu nome fala de uma lula.
+Sou uma série da Coreia do Sul.
+Recortar um biscoito dá pânico em mim.
+456 pessoas cheias de dívidas participam.
+Meus guardas usam círculo, triângulo e quadrado na máscara.
+Em mim, perder uma brincadeira de criança é mortal.
+Uma boneca gigante brinca de Batatinha Frita 1, 2, 3.
+fonte: https://pt.wikipedia.org/wiki/Squid_Game
+
+La Casa de Papel
+Passei em um canal espanhol antes de chegar à Netflix.
+Meu líder vive ajeitando os óculos.
+Um assalto leva vários dias em mim.
+Meus assaltantes invadem o lugar onde se imprime dinheiro.
+Bella Ciao voltou à moda por minha causa.
+Berlim, Nairóbi e Rio fazem parte do bando.
+Todos usam macacão vermelho e máscara de Dalí.
+O Professor planeja tudo, e Tóquio narra.
+fonte: https://pt.wikipedia.org/wiki/La_casa_de_papel
+
+Game of Thrones
+Um copo de café apareceu por engano em uma cena minha.
+Vim dos livros de George R. R. Martin.
+Parte de mim foi gravada na Croácia e na Islândia.
+Meu final dividiu os fãs.
+Um casamento sangrento chocou todo mundo.
+O inverno está chegando.
+Daenerys é a mãe dos dragões.
+Todos disputam um trono feito de espadas.
+fonte: https://pt.wikipedia.org/wiki/Game_of_Thrones
+fonte: https://en.wikipedia.org/wiki/The_Last_of_the_Starks
+
+Big Brother Brasil
+Minha ideia veio da Holanda.
+Meu nome vem de um livro de George Orwell.
+Meu primeiro vencedor foi Kleber Bambam.
+Pedro Bial já me apresentou.
+Costumo passar no começo do ano.
+Tenho líder e anjo.
+O público vota no paredão.
+Um grupo fica preso em uma casa cheia de câmeras.
+fonte: https://pt.wikipedia.org/wiki/Big_Brother_Brasil
+fonte: https://pt.wikipedia.org/wiki/Big_Brother_Brasil_1
+
+Bob Esponja
+Meu criador foi professor de biologia marinha.
+Estreei em 1999.
+Uma das minhas personagens é um esquilo de capacete.
+Minha cidade se chama Fenda do Biquíni.
+Um plâncton tenta roubar uma receita.
+O Siri Cascudo é uma lanchonete.
+Patrick é o melhor amigo do meu herói.
+Meu herói mora em um abacaxi no fundo do mar.
+fonte: https://pt.wikipedia.org/wiki/SpongeBob_SquarePants
+
+Avatar
+Criaram uma língua só para mim.
+Bati o recorde de bilheteria do cinema.
+Meu diretor também fez Titanic.
+Estreei em 2009 e ajudei a espalhar o cinema em 3D.
+Meu herói usa cadeira de rodas.
+Humanos querem um minério valioso.
+Minha história se passa em Pandora.
+Meus personagens são altos e azuis.
+fonte: https://pt.wikipedia.org/wiki/Avatar_(filme)
+
+Jurassic Park
+Vim de um livro de Michael Crichton.
+Um dos meus rugidos leva som de filhote de elefante.
+Estreei em 1993.
+Spielberg me dirigiu.
+A água tremendo no copo é uma cena famosa.
+Um mosquito preso no âmbar é importante em mim.
+Minha história se passa em uma ilha cheia de cercas.
+Tenho dinossauros clonados.
+fonte: https://pt.wikipedia.org/wiki/Jurassic_Park
+
+De Volta para o Futuro
+Trocaram meu ator principal durante as filmagens.
+Minha máquina quase foi uma geladeira.
+Estreei em 1985.
+Meu herói toca Johnny B. Goode em um baile.
+Um raio cai no relógio da cidade.
+É preciso chegar a 88 milhas por hora.
+Marty e o doutor Brown são meus heróis.
+Eles viajam no tempo em um DeLorean.
+fonte: https://pt.wikipedia.org/wiki/Back_to_the_Future
+
+Avenida Brasil
+Fui vendida a mais de cem países.
+João Emanuel Carneiro me escreveu.
+Passei na Globo em 2012.
+O Divino é o meu bairro.
+Uma menina é abandonada em um lixão.
+Tufão é um ex-jogador enganado pela esposa.
+Meu último capítulo parou o país.
+Nina quer se vingar de Carminha.
+fonte: https://pt.wikipedia.org/wiki/Avenida_Brasil_(telenovela)
+
+Pokémon
+Meu criador colecionava insetos quando era criança.
+Comecei em jogos de Game Boy.
+Em 2016, levei multidões às ruas com o celular na mão.
+Meu nome vem de monstros de bolso.
+Uma dupla atrapalhada e um gato falante são meus vilões.
+Tenho cartas que valem muito dinheiro.
+Ash quer ser um mestre.
+Pikachu é o meu bichinho mais famoso.
+fonte: https://pt.wikipedia.org/wiki/Pok%C3%A9mon
+
+Evidências
+José Augusto é um dos meus compositores.
+Outro cantor me gravou antes de eu ficar famosa.
+Estourei no começo dos anos 1990.
+Falo de alguém que tenta negar uma paixão.
+Muita gente me chama de segundo hino nacional.
+Sou um sertanejo que todo mundo grita no fim da festa.
+Sou presença certa no karaokê.
+Chitãozinho e Xororó me cantam.
+fonte: https://pt.wikipedia.org/wiki/Evid%C3%AAncias_(can%C3%A7%C3%A3o)
+
+Minha Mãe É uma Peça
+Nasci no teatro, em um monólogo.
+Meu autor se inspirou na própria família.
+Tenho três filmes.
+Boa parte da história acontece em Niterói.
+Sou uma comédia brasileira.
+Marcelina e Juliano são os filhos.
+Paulo Gustavo vive a protagonista.
+Dona Hermínia anda de bobes no cabelo.
+fonte: https://pt.wikipedia.org/wiki/Minha_M%C3%A3e_%C3%89_uma_Pe%C3%A7a
+
+As Branquelas
+Meus dois atores principais são irmãos na vida real.
+Eles passavam horas na maquiagem.
+Estreei em 2004.
+Passo na televisão o tempo todo.
+Tenho uma batalha de dança em uma boate.
+Meus heróis são agentes do FBI.
+Terry Crews canta A Thousand Miles no carro.
+Dois homens negros se disfarçam de patricinhas loiras.
+fonte: https://pt.wikipedia.org/wiki/White_Chicks
+
+Esqueceram de Mim
+Estreei em 1990.
+Donald Trump aparece na minha continuação.
+Uma aranha enorme passeia no rosto de um homem.
+Meu herói passa loção no rosto e grita.
+Passo na TV todo fim de ano.
+Uma família viaja a Paris e deixa alguém para trás.
+Dois ladrões caem em várias armadilhas.
+Kevin fica sozinho em casa no Natal.
+fonte: https://pt.wikipedia.org/wiki/Home_Alone
+fonte: https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York

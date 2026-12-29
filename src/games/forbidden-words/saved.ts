@@ -1,5 +1,6 @@
 import { load, save } from '../../shared/storage'
 import { cards, categories } from '../../shared/words/cards'
+import { loadUsed, saveUsed } from '../../shared/words/used'
 import { pause } from './match'
 import type { Match, Settings } from './match'
 
@@ -37,16 +38,18 @@ function isSaved(value: unknown): value is Saved {
 
 export function loadSaved(now: number): Saved {
   const saved = load(key, isSaved)
-  if (!saved) return { settings: defaultSettings, used: [], match: null }
+  const used = loadUsed()
+  if (!saved) return { settings: defaultSettings, used, match: null }
   const { match } = saved
-  if (!match) return saved
+  if (!match) return { ...saved, used }
 
   const known = new Set(cards.map((card) => card.id))
   const shown = [...match.plays.map((play) => play.cardId), ...(match.cardId ? [match.cardId] : [])]
-  if (!shown.every((id) => known.has(id))) return { ...saved, used: match.used, match: null }
-  return { ...saved, match: pause(match, now) }
+  if (!shown.every((id) => known.has(id))) return { ...saved, used, match: null }
+  return { ...saved, used, match: pause({ ...match, used }, now) }
 }
 
 export function saveGame(saved: Saved): void {
   save(key, saved)
+  saveUsed(saved.used)
 }

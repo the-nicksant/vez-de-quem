@@ -38,6 +38,6 @@ test('a short one-word answer is also protected', () => {
 
 test('every category has the same number of cards and no answer appears twice', () => {
   const counts = Object.keys(categoryNames).map((id) => cards.filter((c) => c.category === id).length)
-  expect(counts).toEqual([15, 15, 15, 15])
+  expect(counts).toEqual([30, 30, 30, 30, 30])
   expect(new Set(cards.map((card) => normalize(card.answer))).size).toBe(cards.length)
 })

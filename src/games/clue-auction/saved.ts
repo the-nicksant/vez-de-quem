@@ -1,7 +1,7 @@
 import { load, save } from '../../shared/storage'
 import { pause } from './auction'
 import type { Auction, Settings } from './auction'
-import { cards } from './cards'
+import { cards, categories } from './cards'
 
 const key = 'quem-da-menos:v1'
 
@@ -11,7 +11,15 @@ export interface Saved {
   auction: Auction | null
 }
 
-export const defaultSettings: Settings = { teams: ['Time A', 'Time B'], target: 20 }
+export const defaultSettings: Settings = {
+  teams: ['Time A', 'Time B'],
+  target: 20,
+  categories: categories.map(({ id }) => id),
+}
+
+/** Matches saved before categories could be chosen used all of them. */
+const withCategories = (settings: Settings): Settings =>
+  Array.isArray(settings.categories) ? settings : { ...settings, categories: defaultSettings.categories }
 
 function isSaved(value: unknown): value is Saved {
   if (typeof value !== 'object' || value === null) return false
@@ -32,10 +40,11 @@ function isSaved(value: unknown): value is Saved {
 }
 
 export function loadSaved(now: number): Saved {
-  const saved = load(key, isSaved)
-  if (!saved) return { settings: defaultSettings, used: [], auction: null }
-  const { auction } = saved
-  if (!auction) return saved
+  const stored = load(key, isSaved)
+  if (!stored) return { settings: defaultSettings, used: [], auction: null }
+  const saved = { ...stored, settings: withCategories(stored.settings) }
+  if (!saved.auction) return saved
+  const auction = { ...saved.auction, settings: withCategories(saved.auction.settings) }
 
   const needsCard = auction.phase !== 'ready' && auction.phase !== 'over'
   if (needsCard && !cards.some((card) => card.id === auction.cardId)) {

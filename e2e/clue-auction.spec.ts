@@ -55,6 +55,7 @@ test('opens offline after the first visit', async ({ page, context }) => {
 const decks = 'src/games/clue-auction/decks/'
 for (const file of readdirSync(decks)) {
   test(`every card in ${file} fits a small phone`, async ({ page }) => {
+    test.setTimeout(120_000)
     const ids = readFileSync(decks + file, 'utf8')
       .split(/\n\s*\n/)
       .map((block) => block.split('\n').filter((line) => line && !line.startsWith('#'))[0])

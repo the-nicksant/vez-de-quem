@@ -3,7 +3,7 @@ import type { Random } from '../../shared/draw'
 import { equalTurnsWinner } from '../../shared/teams'
 import type { Pair, Team } from '../../shared/teams'
 import { clueCount } from './cards'
-import type { Card } from './cards'
+import type { Card, CategoryId } from './cards'
 
 export const proofMs = 60_000
 
@@ -14,6 +14,7 @@ export type Outcome = 'prover' | 'rival' | 'nobody'
 export interface Settings {
   teams: Pair<string>
   target: number
+  categories: CategoryId[]
 }
 
 export interface Auction {
@@ -61,7 +62,10 @@ export function highestAllowed(auction: Auction): number {
 
 function draw(auction: Auction, cards: Card[], random: Random): Auction {
   const avoid = auction.cardId ? [auction.cardId] : []
-  return { ...auction, ...drawCard(cards.map((card) => card.id), auction.used, avoid, random) }
+  const pool = cards
+    .filter((card) => auction.settings.categories.includes(card.category))
+    .map((card) => card.id)
+  return { ...auction, ...drawCard(pool, auction.used, avoid, random) }
 }
 
 export function startRound(auction: Auction, cards: Card[], random: Random): Auction {

@@ -14,7 +14,7 @@ The game is inspired by clue games such as Perfil, but its name, clues and artwo
 
 - Two teams of one or more people; two or more per team is better. Empty names become `Time A` and `Time B`.
 - Target: 10, 20 or 30 points. Default 20.
-- Pessoa, Lugar, Coisa and Obra cards are always mixed. There is no category choice.
+- Pessoa, Lugar, Coisa, Obra and Bíblia cards are mixed. Since 2026-12-29 the group can turn categories off, mainly because not everyone knows the Bible.
 - The last settings are remembered.
 
 ### Round
@@ -56,11 +56,12 @@ The match is checked only after an even number of rounds. If a team has reached 
 
 ## Cards
 
-- The first deck has 60 cards, 15 per category, written for this game.
+- The deck has 150 cards, 30 per category, written for this game. The first had 60. After a playtest found it too hard, 13 cards about Brazilian classics and similar subjects were removed on 2026-12-29. New answers must be things that almost any group of friends knows.
+- Bíblia cards cite the book and chapter instead of a web page. Clues that come from tradition rather than the text say so.
 - Each card has one answer and exactly eight different clues of at most 70 characters, so eight fit a 320 px phone.
 - Clues speak in the first person, are true on their own, and never contain the answer. Clue 1 should be true but puzzling; clue 8 should make most people get it.
 - **Every fact is checked against a source**, recorded beside the card. Avoid facts that change, such as current records, ages, prices or job titles. No gossip or private matters about living people.
-- A card does not repeat until all 60 have been shown, including across matches on the same phone.
+- A card does not repeat until every card in the chosen categories has been shown, including across matches on the same phone.
 
 Cards live in one text file per category:
 
@@ -107,7 +108,7 @@ The game uses the lambe-lambe style already built. The poster colour always show
 ## Testing
 
 - Unit: bidding order and limits, challenge, undo, proof timing, scoring, equal rounds, ties and card reuse.
-- Deck: clue count and length, repeated clues or answers, missing sources, leaked answers, 15 cards per category.
+- Deck: clue count and length, repeated clues or answers, missing sources, leaked answers, 30 cards per category.
 - Component: a full round, a steal, pausing, restoring and the double-tap guard.
 - Browser at 320 × 568: a full match, offline opening, and every card fitting with all eight clues open.
 - All of Palavra Vetada's existing tests.
@@ -115,4 +116,4 @@ The game uses the lambe-lambe style already built. The poster colour always show
 
 ## Not included
 
-Perfil-style surprise clues, a board, more than two teams, category choice, a timer for bidding or stealing, and custom cards.
+Perfil-style surprise clues, a board, more than two teams, a timer for bidding or stealing, and custom cards.

@@ -22,6 +22,8 @@ export interface Match {
   phase: Phase
   scores: number[]
   used: string[]
+  /** Plain names of everyone who has been out in this group, oldest first. */
+  outs: string[]
   wordId: string
   /** The person who does not know the word. */
   out: number
@@ -46,8 +48,35 @@ export function namesProblem(names: string[]): string | null {
 
 const pickSeat = (count: number, random: Random) => Math.floor(random() * count)
 
+/** The past belongs to one group. With someone new it restarts, or they would be out again and again. */
+export function outsOfGroup(names: string[], previous: { names: string[]; outs: string[] }): string[] {
+  const plain = (group: string[]) => group.map(normalize).sort().join('|')
+  return plain(names) === plain(previous.names) ? previous.outs : []
+}
+
+/**
+ * How likely each person is to be out, relative to the others. Each extra time out halves
+ * the chance, at most twice, and so does having been out in the last round. Nobody ever
+ * reaches zero, so the group can never rule a person out.
+ */
+export function outWeights(names: string[], outs: string[]): number[] {
+  const plain = names.map(normalize)
+  const times = plain.map((name) => outs.filter((out) => out === name).length)
+  const fewest = Math.min(...times)
+  return plain.map(
+    (name, seat) => 0.5 ** (Math.min(times[seat]! - fewest, 2) + (name === outs.at(-1) ? 1 : 0)),
+  )
+}
+
+function pickOut(names: string[], outs: string[], random: Random): number {
+  const weights = outWeights(names, outs)
+  let point = random() * weights.reduce((sum, weight) => sum + weight, 0)
+  const seat = weights.findIndex((weight) => (point -= weight) < 0)
+  return seat === -1 ? names.length - 1 : seat
+}
+
 function deal(
-  match: Pick<Match, 'settings' | 'scores' | 'used'>,
+  match: Pick<Match, 'settings' | 'scores' | 'used' | 'outs'>,
   words: Word[],
   random: Random,
 ): Match {
@@ -55,14 +84,16 @@ function deal(
   const pool = words.filter((word) => categories.includes(word.category)).map((word) => word.id)
   const last = match.used.at(-1)
   const { cardId, used } = drawCard(pool, match.used, last ? [last] : [], random)
+  const out = pickOut(names, match.outs, random)
   return {
     settings: match.settings,
     scores: match.scores,
     phase: 'pass',
     used,
+    outs: [...match.outs, normalize(names[out]!)],
     wordId: cardId,
-    // Both draws ignore past rounds. Any fairer order would let people rule someone out.
-    out: pickSeat(names.length, random),
+    out,
+    // Ignores who is out, so the first person to speak says nothing about it.
     starter: pickSeat(names.length, random),
     seat: 0,
     again: false,
@@ -75,8 +106,9 @@ export function createMatch(
   used: string[],
   words: Word[],
   random: Random,
+  outs: string[] = [],
 ): Match {
-  return deal({ settings, scores: settings.names.map(() => 0), used }, words, random)
+  return deal({ settings, scores: settings.names.map(() => 0), used, outs }, words, random)
 }
 
 export function look(match: Match): Match {
@@ -101,9 +133,11 @@ export function lookAgain(match: Match, seat: number): Match {
   return { ...match, phase: 'pass', seat, again: true }
 }
 
-/** Someone saw another person's screen. Nobody scores. */
+/** Someone saw another person's screen. Nobody scores, and the round does not count as a time out. */
 export function redeal(match: Match, words: Word[], random: Random): Match {
-  return match.phase === 'clues' ? deal(match, words, random) : match
+  return match.phase === 'clues'
+    ? deal({ ...match, outs: match.outs.slice(0, -1) }, words, random)
+    : match
 }
 
 export function startPointing(match: Match): Match {
@@ -163,7 +197,7 @@ export function nextRound(match: Match, words: Word[], random: Random): Match {
 }
 
 export function rematch(match: Match, words: Word[], random: Random): Match {
-  return match.phase === 'over' ? createMatch(match.settings, match.used, words, random) : match
+  return match.phase === 'over' ? createMatch(match.settings, match.used, words, random, match.outs) : match
 }
 
 /** Seats from the highest score to the lowest. Ties keep the seating order. */

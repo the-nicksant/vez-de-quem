@@ -11,7 +11,7 @@ const cards: Card[] = ['a', 'b', 'c'].map((id) => ({
 }))
 const first = () => 0
 const start = (extra: Partial<Auction> = {}) =>
-  startRound({ ...createAuction({ teams: ['A', 'B'], target: 20 }), ...extra }, cards, first)
+  startRound({ ...createAuction({ teams: ['A', 'B'], target: 20, categories: ['coisa'] }), ...extra }, cards, first)
 const bids = (auction: Auction, ...list: number[]) => list.reduce(bid, auction)
 const proving = (...list: number[]) => startProof(challenge(bids(start(), ...list)), 0)
 const finish = (auction: Auction, outcome: Outcome) => confirmRound(reveal(endProof(auction)), outcome)

@@ -48,3 +48,103 @@ Café | preto, xícara, manhã, acordar, coador
 Chimarrão | gaúcho, erva, cuia, quente, bomba
 Caipirinha | limão, cachaça, açúcar, gelo, drinque
 Guaraná | refrigerante, Antarctica, Amazônia, lata, fruta
+Pão francês | padaria, casca, manteiga, quentinho, café
+Morango | vermelho, chantilly, chocolate, semente, fruta
+Churros | doce de leite, canela, frito, carrinho, recheio
+Picanha | churrasco, gordura, carne, espeto, boi
+Cerveja | gelada, lata, bar, garrafa, espuma
+Ovo de Páscoa | chocolate, coelho, embrulho, domingo, recheio
+Quibe | árabe, trigo, frito, carne, hortelã
+Brócolis | verde, árvore, criança, legume, vapor
+Milk-shake | canudo, sorvete, Bob's, leite, copo
+Nhoque | batata, massa, dia 29, dinheiro, molho
+Limão | azedo, verde, caipirinha, espremer, ácido
+Pamonha | milho, palha, carro, Piracicaba, fresquinha
+Bacalhau | Portugal, Páscoa, batata, peixe, azeite
+Pavê | tio, piada, Natal, camada, biscoito
+Ketchup | vermelho, tomate, batata frita, molho, Heinz
+Sopa | colher, quente, inverno, caldo, legume
+Maçã | Branca de Neve, vermelha, Apple, Eva, cobra
+Esfiha | árabe, Habib's, carne, aberta, massa
+Chiclete | mascar, grudar, bola, menta, cabelo
+Vinho | uva, taça, tinto, rolha, garrafa
+Cuscuz | milho, Nordeste, vapor, manteiga, amarelo
+Bacon | porco, gordura, defumado, crocante, hambúrguer
+Mel | abelha, doce, colmeia, urso, garganta
+Abóbora | Halloween, laranja, Cinderela, doce, legume
+Yakisoba | chinês, macarrão, legumes, shoyu, caixinha
+Quindim | coco, gema, amarelo, doce, padaria
+Camarão | moranga, rosa, alho, casca, praia
+Biscoito | bolacha, recheado, pacote, maisena, leite
+Maracujá | calmante, azedo, suco, semente, mousse
+Escondidinho | carne-seca, mandioca, purê, queijo, camada
+Champanhe | estourar, Ano-Novo, taça, borbulha, brinde
+Azeitona | caroço, pizza, verde, empada, oliva
+Panqueca | massa, enrolar, virar, frigideira, carne
+Algodão-doce | nuvem, rosa, açúcar, parque, palito
+Mandioca | aipim, macaxeira, raiz, frita, farinha
+Peru de Natal | ceia, ave, dezembro, forno, recheio
+Torresmo | porco, pele, crocante, gordura, boteco
+Fondue | queijo, chocolate, inverno, espeto, panelinha
+Abacate | verde, caroço, vitamina, cremoso, guacamole
+Nuggets | frango, empanado, criança, McDonald's, congelado
+Wasabi | arder, verde, sushi, japonês, raiz
+Bife à parmegiana | queijo, molho, empanado, presunto, carne
+Gelatina | tremer, colorida, hospital, geladeira, sobremesa
+Caranguejo | pinça, lado, mangue, casca, praia
+Refrigerante | gás, lata, Coca-Cola, garrafa, açúcar
+Canjica | milho, branca, junina, leite, canela
+Uva | vinho, cacho, roxa, passa, verde
+Misto-quente | presunto, queijo, chapa, sanduíche, lanche
+Nutella | avelã, pão, chocolate, pote, creme
+Quiabo | baba, verde, frango, Minas, escorregar
+Risoto | arroz, italiano, cremoso, queijo, funghi
+Chá | xícara, saquinho, camomila, inglês, quente
+Pé de moleque | amendoim, junina, rapadura, doce, duro
+Tomate | vermelho, salada, molho, ketchup, fruta
+Carne de sol | Nordeste, mandioca, sal, seca, manteiga
+Croissant | França, massa folhada, meia-lua, padaria, chocolate
+Tangerina | mexerica, bergamota, gomo, cheiro, descascar
+Maionese | salada, ovo, batata, Hellmann's, sanduíche
+Lagosta | mar, cara, vermelha, luxo, garra
+Brownie | chocolate, quadrado, nozes, sorvete, americano
+Baião de dois | arroz, feijão, queijo coalho, Nordeste, Ceará
+Pepino | verde, olho, salada, picles, rodela
+Linguiça | churrasco, porco, calabresa, espeto, pão
+Marshmallow | fogueira, branco, macio, espeto, acampamento
+Iogurte | morango, leite, potinho, geladeira, Danone
+Batata-doce | academia, frango, roxa, assada, treino
+Burrito | México, enrolado, feijão, tortilha, carne
+Bombom | chocolate, caixa, Sonho de Valsa, presente, recheio
+Ovo | galinha, gema, clara, casca, fritar
+Tequila | México, sal, limão, dose, careta
+Empada | palmito, azeitona, forno, massa, salgado
+Jaca | pé, grande, cheiro, grudar, fruta
+Almôndega | carne, bolinha, molho, espaguete, moída
+Rabanada | Natal, pão, canela, ovo, fritar
+Cogumelo | Mario, chapéu, venenoso, strogonoff, floresta
+Doce de leite | Minas, Argentina, churros, pote, cremoso
+Marmita | almoço, trabalho, pote, esquentar, quentinha
+Caju | castanha, Nordeste, suco, fruta, amarelo
+Sal | branco, mar, pitada, tempero, churrasco
+Polenta | milho, fubá, italiana, frita, molho
+Donut | buraco, rosquinha, Homer, cobertura, policial
+Berinjela | roxa, emoji, legume, lasanha, antepasto
+Cappuccino | café, espuma, canela, leite, italiano
+Amendoim | cerveja, casca, paçoca, estádio, torrado
+Bobó de camarão | mandioca, dendê, Bahia, coco, cremoso
+Kiwi | verde, peludo, azedo, Nova Zelândia, fruta
+Leite condensado | lata, brigadeiro, Moça, pudim, doce
+Macarronada | molho, domingo, vó, tomate, massa
+Caviar | ovas, rico, caro, peixe, Zeca Pagodinho
+Petit gâteau | bolinho, sorvete, quente, chocolate, recheio
+Alface | salada, verde, folha, crespa, hambúrguer
+Mortadela | sanduíche, São Paulo, Mercadão, fatia, pão
+Nescau | chocolate, leite, criança, pó, Toddy
+Orégano | pizza, tempero, seco, verde, folhinha
+Pirulito | palito, chupar, doce, criança, colorido
+Cereja | bolo, vermelha, topo, cabinho, fruta
+Mamão | laranja, semente, intestino, papaia, café da manhã
+Ostra | pérola, concha, mar, limão, crua
+Self-service | quilo, bandeja, restaurante, balança, prato
+Beterraba | roxa, salada, açúcar, legume, terra

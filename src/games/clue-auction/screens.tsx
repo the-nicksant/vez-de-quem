@@ -1,10 +1,11 @@
 import { useState } from 'react'
+import { CategoryPicker } from '../../shared/CategoryPicker'
 import { FitText, splitLines } from '../../shared/FitText'
 import { Choice, QuitScreen, Score, TeamFields, teamNames } from '../../shared/match-ui'
 import { other } from '../../shared/teams'
 import { bidder, highestAllowed, lowestBid, points, proofMs, prover } from './auction'
 import type { Auction, Outcome, Settings } from './auction'
-import { categoryNames, clueCount } from './cards'
+import { categories, categoryNames, clueCount } from './cards'
 import type { CategoryId } from './cards'
 
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
@@ -24,8 +25,8 @@ export function Setup(props: { initial: Settings; onStart: (settings: Settings) 
       <details>
         <summary>Como jogar</summary>
         <p>
-          Cada carta esconde uma pessoa, um lugar, uma coisa ou uma obra. Todos veem a primeira de
-          oito pistas. Os times se revezam dizendo com quantas pistas acertam, sempre menos que o
+          Cada carta esconde uma pessoa, um lugar, uma coisa, uma obra (filme, série, livro ou
+          música) ou algo da Bíblia. Todos veem a primeira de oito pistas. Os times se revezam dizendo com quantas pistas acertam, sempre menos que o
           lance anterior.
         </p>
         <p>
@@ -54,7 +55,14 @@ export function Setup(props: { initial: Settings; onStart: (settings: Settings) 
           value={settings.target}
           onChange={(target) => setSettings({ ...settings, target })}
         />
-        <button className="block big">Começar partida</button>
+        <CategoryPicker
+          categories={categories}
+          selected={settings.categories}
+          onChange={(selected) => setSettings({ ...settings, categories: selected })}
+        />
+        <button className="block big" disabled={settings.categories.length === 0}>
+          Começar partida
+        </button>
       </form>
     </main>
   )

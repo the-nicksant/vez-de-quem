@@ -1,5 +1,6 @@
 import { load, save } from '../../shared/storage'
 import { categories } from '../../shared/words/cards'
+import { loadUsed, saveUsed } from '../../shared/words/used'
 import { cover, maxPeople, minPeople } from './round'
 import type { Match, Settings } from './round'
 import { words } from './words'
@@ -9,6 +10,8 @@ const key = 'quem-ta-por-fora:v1'
 export interface Saved {
   settings: Settings
   used: string[]
+  /** Who has been out in the group named in `settings`. */
+  outs: string[]
   match: Match | null
 }
 
@@ -42,6 +45,10 @@ function isMatch(match: Partial<Match> | undefined): boolean {
   )
 }
 
+/** Rounds saved before the game remembered who had been out have no `outs`. */
+const outsIn = (value: { outs?: unknown }): string[] =>
+  Array.isArray(value.outs) ? value.outs.filter((name) => typeof name === 'string') : []
+
 function isSaved(value: unknown): value is Saved {
   if (typeof value !== 'object' || value === null) return false
   const saved = value as Partial<Saved>
@@ -55,15 +62,17 @@ function isSaved(value: unknown): value is Saved {
 /** A private screen always comes back covered. */
 export function loadSaved(): Saved {
   const saved = load(key, isSaved)
-  if (!saved) return { settings: defaultSettings, used: [], match: null }
-  const { match } = saved
-  if (!match) return saved
-  if (!words.some((word) => word.id === match.wordId)) {
-    return { ...saved, used: match.used, match: null }
+  const used = loadUsed()
+  if (!saved) return { settings: defaultSettings, used, outs: [], match: null }
+  const { settings, match } = saved
+  if (!match || !words.some((word) => word.id === match.wordId)) {
+    return { settings, used, outs: outsIn(match ?? saved), match: null }
   }
-  return { ...saved, match: cover(match) }
+  const outs = outsIn(match)
+  return { settings, used, outs, match: cover({ ...match, used, outs }) }
 }
 
 export function saveGame(saved: Saved): void {
   save(key, saved)
+  saveUsed(saved.used)
 }

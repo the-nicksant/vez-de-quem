@@ -1,12 +1,11 @@
-import { Icon } from '../Icon'
-import { categories } from './cards'
-import type { CategoryId } from './cards'
+import { Icon } from './Icon'
 
-export function CategoryPicker(props: {
-  selected: CategoryId[]
-  onChange: (selected: CategoryId[]) => void
+export function CategoryPicker<Id extends string>(props: {
+  categories: readonly { id: Id; name: string }[]
+  selected: Id[]
+  onChange: (selected: Id[]) => void
 }) {
-  const { selected, onChange } = props
+  const { categories, selected, onChange } = props
   return (
     <>
       <fieldset>
